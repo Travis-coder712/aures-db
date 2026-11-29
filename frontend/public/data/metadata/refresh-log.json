@@ -2,6 +2,16 @@
   "refreshes": [
     {
       "phase": "intelligence",
+      "timestamp": "2026-11-30T07:08:58.519866",
+      "success": true
+    },
+    {
+      "phase": "data",
+      "timestamp": "2026-11-30T07:06:12.731671",
+      "success": true
+    },
+    {
+      "phase": "intelligence",
       "timestamp": "2026-11-23T07:13:54.901567",
       "success": true
     },
