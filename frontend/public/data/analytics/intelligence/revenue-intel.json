@@ -373,45 +373,45 @@
       "year": 2026,
       "revenue_per_mw": {
         "count": 33,
-        "mean": 114725.8,
-        "median": 106480.0,
-        "p25": 63546.0,
-        "p75": 141264.0
+        "mean": 126862.5,
+        "median": 120211.0,
+        "p25": 68859.0,
+        "p75": 156309.0
       },
       "energy_price": {
         "count": 33,
-        "mean": 141.7,
-        "median": 124.7,
-        "p25": 114.3,
-        "p75": 169.3
+        "mean": 141.6,
+        "median": 126.7,
+        "p25": 114.8,
+        "p75": 168.9
       },
       "capacity_factor": {
         "count": 33,
         "mean": 11.7,
-        "median": 11.6,
-        "p25": 6.6,
-        "p75": 14.9
+        "median": 11.5,
+        "p25": 6.7,
+        "p75": 14.6
       },
       "bess_spread": {
         "count": 33,
-        "mean": 95.0,
-        "median": 76.0,
-        "p25": 69.4,
-        "p75": 83.8
+        "mean": 94.2,
+        "median": 76.5,
+        "p25": 70.1,
+        "p75": 80.0
       },
       "discharge_price": {
         "count": 33,
-        "mean": 127.1,
-        "median": 105.8,
-        "p25": 99.3,
-        "p75": 138.3
+        "mean": 127.0,
+        "median": 107.2,
+        "p25": 99.7,
+        "p75": 136.7
       },
       "charge_price": {
         "count": 33,
-        "mean": 32.1,
-        "median": 28.9,
-        "p25": 22.3,
-        "p75": 42.6
+        "mean": 32.7,
+        "median": 29.1,
+        "p25": 21.3,
+        "p75": 43.8
       }
     },
     {
@@ -519,24 +519,24 @@
       "year": 2026,
       "revenue_per_mw": {
         "count": 1,
-        "mean": 40579.0,
-        "median": 40579.0,
-        "p25": 40579.0,
-        "p75": 40579.0
+        "mean": 48013.0,
+        "median": 48013.0,
+        "p25": 48013.0,
+        "p75": 48013.0
       },
       "energy_price": {
         "count": 1,
-        "mean": 46.8,
-        "median": 46.8,
-        "p25": 46.8,
-        "p75": 46.8
+        "mean": 49.8,
+        "median": 49.8,
+        "p25": 49.8,
+        "p75": 49.8
       },
       "capacity_factor": {
         "count": 1,
-        "mean": 11.9,
-        "median": 11.9,
-        "p25": 11.9,
-        "p75": 11.9
+        "mean": 12.0,
+        "median": 12.0,
+        "p25": 12.0,
+        "p75": 12.0
       }
     },
     {
@@ -744,24 +744,24 @@
       "year": 2026,
       "revenue_per_mw": {
         "count": 33,
-        "mean": 179258.8,
-        "median": 185726.0,
-        "p25": 101405.0,
-        "p75": 249714.0
+        "mean": 194374.8,
+        "median": 190246.0,
+        "p25": 119892.0,
+        "p75": 260961.0
       },
       "energy_price": {
         "count": 33,
-        "mean": 88.3,
-        "median": 84.6,
-        "p25": 75.4,
-        "p75": 94.1
+        "mean": 89.4,
+        "median": 86.1,
+        "p25": 77.0,
+        "p75": 95.3
       },
       "capacity_factor": {
         "count": 33,
-        "mean": 29.4,
-        "median": 27.7,
-        "p25": 14.1,
-        "p75": 40.4
+        "mean": 28.6,
+        "median": 27.1,
+        "p25": 13.6,
+        "p75": 39.2
       }
     },
     {
@@ -969,24 +969,24 @@
       "year": 2026,
       "revenue_per_mw": {
         "count": 78,
-        "mean": 55866.1,
-        "median": 52280.0,
-        "p25": 43224.0,
-        "p75": 68181.0
+        "mean": 64838.1,
+        "median": 61451.0,
+        "p25": 50491.0,
+        "p75": 78466.0
       },
       "energy_price": {
         "count": 78,
-        "mean": 41.2,
-        "median": 39.9,
-        "p25": 32.2,
-        "p75": 51.4
+        "mean": 43.0,
+        "median": 41.7,
+        "p25": 33.9,
+        "p75": 52.8
       },
       "capacity_factor": {
         "count": 78,
-        "mean": 18.9,
-        "median": 19.4,
-        "p25": 16.2,
-        "p75": 21.2
+        "mean": 19.2,
+        "median": 19.5,
+        "p25": 16.5,
+        "p75": 21.7
       }
     },
     {
@@ -1194,24 +1194,24 @@
       "year": 2026,
       "revenue_per_mw": {
         "count": 80,
-        "mean": 115142.7,
-        "median": 112613.0,
-        "p25": 74183.0,
-        "p75": 153729.0
+        "mean": 130291.7,
+        "median": 128670.5,
+        "p25": 85752.0,
+        "p75": 171151.0
       },
       "energy_price": {
         "count": 80,
-        "mean": 54.2,
-        "median": 58.3,
-        "p25": 36.8,
-        "p75": 69.5
+        "mean": 56.2,
+        "median": 59.7,
+        "p25": 39.3,
+        "p75": 71.1
       },
       "capacity_factor": {
         "count": 80,
-        "mean": 29.0,
-        "median": 29.1,
-        "p25": 24.6,
-        "p75": 32.9
+        "mean": 28.8,
+        "median": 28.9,
+        "p25": 24.2,
+        "p75": 33.0
       }
     }
   ],
@@ -1258,8 +1258,8 @@
       },
       {
         "year": 2026,
-        "median_rpm": 106480.0,
-        "yoy_change_pct": 34.3
+        "median_rpm": 120211.0,
+        "yoy_change_pct": 51.6
       }
     ],
     "hybrid": [
@@ -1284,8 +1284,8 @@
       },
       {
         "year": 2026,
-        "median_rpm": 40579.0,
-        "yoy_change_pct": -18.9
+        "median_rpm": 48013.0,
+        "yoy_change_pct": -4.1
       }
     ],
     "pumped_hydro": [
@@ -1330,8 +1330,8 @@
       },
       {
         "year": 2026,
-        "median_rpm": 185726.0,
-        "yoy_change_pct": -34.9
+        "median_rpm": 190246.0,
+        "yoy_change_pct": -33.3
       }
     ],
     "solar": [
@@ -1376,8 +1376,8 @@
       },
       {
         "year": 2026,
-        "median_rpm": 52280.0,
-        "yoy_change_pct": -10.1
+        "median_rpm": 61451.0,
+        "yoy_change_pct": 5.6
       }
     ],
     "wind": [
@@ -1422,8 +1422,8 @@
       },
       {
         "year": 2026,
-        "median_rpm": 112613.0,
-        "yoy_change_pct": -28.4
+        "median_rpm": 128670.5,
+        "yoy_change_pct": -18.2
       }
     ]
   },
@@ -1594,46 +1594,46 @@
         {
           "project_id": "upper-tumut",
           "name": "Upper Tumut",
-          "revenue_per_mw": 188720.0,
-          "capacity_factor_pct": 24.1,
+          "revenue_per_mw": 209679.0,
+          "capacity_factor_pct": 23.9,
           "capacity_mw": 665.0,
-          "yoy_change_pct": -45.7,
+          "yoy_change_pct": -39.7,
           "latest_year": 2026
         },
         {
           "project_id": "guthega",
           "name": "Guthega",
-          "revenue_per_mw": 135748.0,
-          "capacity_factor_pct": 20.5,
+          "revenue_per_mw": 146106.0,
+          "capacity_factor_pct": 19.9,
           "capacity_mw": 80.0,
-          "yoy_change_pct": -40.8,
+          "yoy_change_pct": -36.3,
           "latest_year": 2026
         },
         {
           "project_id": "blowering",
           "name": "Blowering",
-          "revenue_per_mw": 67279.0,
-          "capacity_factor_pct": 9.9,
+          "revenue_per_mw": 101941.0,
+          "capacity_factor_pct": 13.3,
           "capacity_mw": 80.0,
-          "yoy_change_pct": -54.5,
+          "yoy_change_pct": -31.0,
           "latest_year": 2026
         },
         {
           "project_id": "tumut-3",
           "name": "Tumut 3",
-          "revenue_per_mw": 64952.0,
-          "capacity_factor_pct": 6.5,
+          "revenue_per_mw": 68500.0,
+          "capacity_factor_pct": 6.4,
           "capacity_mw": 1800.0,
-          "yoy_change_pct": -62.0,
+          "yoy_change_pct": -59.9,
           "latest_year": 2026
         },
         {
           "project_id": "shoalhaven",
           "name": "Shoalhaven",
-          "revenue_per_mw": 43928.0,
-          "capacity_factor_pct": 9.6,
+          "revenue_per_mw": 49035.0,
+          "capacity_factor_pct": 9.5,
           "capacity_mw": 247.0,
-          "yoy_change_pct": -71.0,
+          "yoy_change_pct": -67.6,
           "latest_year": 2026
         }
       ],
@@ -1641,176 +1641,176 @@
         {
           "project_id": "west-kiewa",
           "name": "West Kiewa",
-          "revenue_per_mw": 141698.0,
-          "capacity_factor_pct": 24.9,
+          "revenue_per_mw": 154729.0,
+          "capacity_factor_pct": 24.4,
           "capacity_mw": 68.0,
-          "yoy_change_pct": -24.1,
+          "yoy_change_pct": -17.1,
           "latest_year": 2026
         },
         {
           "project_id": "murray-1",
           "name": "Murray 1",
-          "revenue_per_mw": 117198.0,
-          "capacity_factor_pct": 14.1,
+          "revenue_per_mw": 126155.0,
+          "capacity_factor_pct": 13.6,
           "capacity_mw": 950.0,
-          "yoy_change_pct": -33.9,
+          "yoy_change_pct": -28.8,
           "latest_year": 2026
         },
         {
           "project_id": "murray-2",
           "name": "Murray 2",
-          "revenue_per_mw": 117198.0,
-          "capacity_factor_pct": 14.1,
+          "revenue_per_mw": 126155.0,
+          "capacity_factor_pct": 13.6,
           "capacity_mw": 625.0,
-          "yoy_change_pct": -33.9,
+          "yoy_change_pct": -28.8,
           "latest_year": 2026
         },
         {
           "project_id": "bogong-mackay",
           "name": "Bogong / Mackay",
-          "revenue_per_mw": 80734.0,
-          "capacity_factor_pct": 8.4,
+          "revenue_per_mw": 86878.0,
+          "capacity_factor_pct": 8.3,
           "capacity_mw": 300.0,
-          "yoy_change_pct": -58.0,
+          "yoy_change_pct": -54.8,
           "latest_year": 2026
         },
         {
           "project_id": "eildon",
           "name": "Eildon",
-          "revenue_per_mw": 62282.0,
-          "capacity_factor_pct": 10.1,
+          "revenue_per_mw": 74579.0,
+          "capacity_factor_pct": 10.6,
           "capacity_mw": 120.0,
-          "yoy_change_pct": -73.5,
+          "yoy_change_pct": -68.2,
           "latest_year": 2026
         },
         {
           "project_id": "dartmouth",
           "name": "Dartmouth",
-          "revenue_per_mw": 55569.0,
-          "capacity_factor_pct": 7.8,
+          "revenue_per_mw": 57282.0,
+          "capacity_factor_pct": 7.2,
           "capacity_mw": 185.0,
-          "yoy_change_pct": -82.3,
+          "yoy_change_pct": -81.8,
           "latest_year": 2026
         }
       ],
       "QLD": [
         {
-          "project_id": "barron-gorge",
-          "name": "Barron Gorge",
-          "revenue_per_mw": 343512.0,
-          "capacity_factor_pct": 62.7,
-          "capacity_mw": 66.0,
-          "yoy_change_pct": 20.4,
+          "project_id": "kareeya",
+          "name": "Kareeya",
+          "revenue_per_mw": 383083.0,
+          "capacity_factor_pct": 64.5,
+          "capacity_mw": 86.4,
+          "yoy_change_pct": -43.4,
           "latest_year": 2026
         },
         {
-          "project_id": "kareeya",
-          "name": "Kareeya",
-          "revenue_per_mw": 343004.0,
-          "capacity_factor_pct": 64.6,
-          "capacity_mw": 86.4,
-          "yoy_change_pct": -49.3,
+          "project_id": "barron-gorge",
+          "name": "Barron Gorge",
+          "revenue_per_mw": 373237.0,
+          "capacity_factor_pct": 60.5,
+          "capacity_mw": 66.0,
+          "yoy_change_pct": 30.9,
           "latest_year": 2026
         },
         {
           "project_id": "wivenhoe",
           "name": "Wivenhoe",
-          "revenue_per_mw": 101405.0,
-          "capacity_factor_pct": 26.1,
+          "revenue_per_mw": 119892.0,
+          "capacity_factor_pct": 27.1,
           "capacity_mw": 570.0,
-          "yoy_change_pct": -59.9,
+          "yoy_change_pct": -52.6,
           "latest_year": 2026
         }
       ],
       "TAS": [
         {
-          "project_id": "fisher",
-          "name": "Fisher",
-          "revenue_per_mw": 307498.0,
-          "capacity_factor_pct": 56.1,
-          "capacity_mw": 46.0,
-          "yoy_change_pct": -26.0,
+          "project_id": "tarraleah",
+          "name": "Tarraleah",
+          "revenue_per_mw": 319450.0,
+          "capacity_factor_pct": 53.2,
+          "capacity_mw": 94.0,
+          "yoy_change_pct": -37.9,
           "latest_year": 2026
         },
         {
-          "project_id": "tarraleah",
-          "name": "Tarraleah",
-          "revenue_per_mw": 281507.0,
-          "capacity_factor_pct": 52.4,
-          "capacity_mw": 94.0,
-          "yoy_change_pct": -45.3,
+          "project_id": "fisher",
+          "name": "Fisher",
+          "revenue_per_mw": 311103.0,
+          "capacity_factor_pct": 51.6,
+          "capacity_mw": 46.0,
+          "yoy_change_pct": -25.1,
           "latest_year": 2026
         },
         {
           "project_id": "bastyan",
           "name": "Bastyan",
-          "revenue_per_mw": 273434.0,
-          "capacity_factor_pct": 45.9,
+          "revenue_per_mw": 288591.0,
+          "capacity_factor_pct": 43.0,
           "capacity_mw": 88.0,
-          "yoy_change_pct": -9.3,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "mackintosh",
-          "name": "Mackintosh",
-          "revenue_per_mw": 273191.0,
-          "capacity_factor_pct": 44.5,
-          "capacity_mw": 89.0,
-          "yoy_change_pct": -5.2,
+          "yoy_change_pct": -4.2,
           "latest_year": 2026
         },
         {
           "project_id": "catagunya-liapootah-wayatinah",
           "name": "Catagunya / Liapootah / Wayatinah",
-          "revenue_per_mw": 265844.0,
-          "capacity_factor_pct": 46.1,
+          "revenue_per_mw": 287327.0,
+          "capacity_factor_pct": 45.1,
           "capacity_mw": 190.0,
-          "yoy_change_pct": -37.0,
+          "yoy_change_pct": -31.9,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "mackintosh",
+          "name": "Mackintosh",
+          "revenue_per_mw": 286765.0,
+          "capacity_factor_pct": 41.5,
+          "capacity_mw": 89.0,
+          "yoy_change_pct": -0.5,
           "latest_year": 2026
         },
         {
           "project_id": "john-butters",
           "name": "John Butters",
-          "revenue_per_mw": 252312.0,
-          "capacity_factor_pct": 37.7,
+          "revenue_per_mw": 283904.0,
+          "capacity_factor_pct": 37.2,
           "capacity_mw": 144.0,
-          "yoy_change_pct": -35.1,
+          "yoy_change_pct": -27.0,
           "latest_year": 2026
         },
         {
           "project_id": "reece",
           "name": "Reece",
-          "revenue_per_mw": 249714.0,
-          "capacity_factor_pct": 42.1,
+          "revenue_per_mw": 260961.0,
+          "capacity_factor_pct": 39.4,
           "capacity_mw": 238.0,
-          "yoy_change_pct": -20.1,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "repulse",
-          "name": "Repulse",
-          "revenue_per_mw": 231314.0,
-          "capacity_factor_pct": 40.4,
-          "capacity_mw": 34.0,
-          "yoy_change_pct": -35.1,
+          "yoy_change_pct": -16.5,
           "latest_year": 2026
         },
         {
           "project_id": "poatina",
           "name": "Poatina",
-          "revenue_per_mw": 216078.0,
-          "capacity_factor_pct": 30.0,
+          "revenue_per_mw": 253031.0,
+          "capacity_factor_pct": 31.3,
           "capacity_mw": 372.0,
-          "yoy_change_pct": 11.8,
+          "yoy_change_pct": 30.9,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "repulse",
+          "name": "Repulse",
+          "revenue_per_mw": 248533.0,
+          "capacity_factor_pct": 39.2,
+          "capacity_mw": 34.0,
+          "yoy_change_pct": -30.2,
           "latest_year": 2026
         },
         {
           "project_id": "meadowbank",
           "name": "Meadowbank",
-          "revenue_per_mw": 213682.0,
-          "capacity_factor_pct": 36.2,
+          "revenue_per_mw": 224745.0,
+          "capacity_factor_pct": 34.4,
           "capacity_mw": 44.0,
-          "yoy_change_pct": -23.0,
+          "yoy_change_pct": -19.0,
           "latest_year": 2026
         }
       ]
@@ -1820,91 +1820,91 @@
         {
           "project_id": "limondale-bess",
           "name": "Limondale BESS",
-          "revenue_per_mw": 387386.0,
-          "capacity_factor_pct": 41.4,
+          "revenue_per_mw": 441440.0,
+          "capacity_factor_pct": 42.1,
           "capacity_mw": 50.0,
-          "yoy_change_pct": 5126.5,
+          "yoy_change_pct": 5855.7,
           "latest_year": 2026
         },
         {
           "project_id": "smithfield-bess",
           "name": "Smithfield BESS",
-          "revenue_per_mw": 169116.0,
-          "capacity_factor_pct": 13.7,
+          "revenue_per_mw": 187811.0,
+          "capacity_factor_pct": 13.9,
           "capacity_mw": 65.0,
-          "yoy_change_pct": 380.6,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "riverina-energy-storage-system-1",
-          "name": "Riverina Energy Storage System 1",
-          "revenue_per_mw": 166585.0,
-          "capacity_factor_pct": 13.5,
-          "capacity_mw": 60.0,
-          "yoy_change_pct": -63.8,
+          "yoy_change_pct": 433.8,
           "latest_year": 2026
         },
         {
           "project_id": "capital-battery",
           "name": "Capital Battery",
-          "revenue_per_mw": 166407.0,
+          "revenue_per_mw": 184857.0,
           "capacity_factor_pct": 15.5,
           "capacity_mw": 100.0,
-          "yoy_change_pct": -39.5,
+          "yoy_change_pct": -32.8,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "riverina-energy-storage-system-1",
+          "name": "Riverina Energy Storage System 1",
+          "revenue_per_mw": 181083.0,
+          "capacity_factor_pct": 13.4,
+          "capacity_mw": 60.0,
+          "yoy_change_pct": -60.7,
           "latest_year": 2026
         },
         {
           "project_id": "riverina-energy-storage-system-2",
           "name": "Riverina Energy Storage System 2",
-          "revenue_per_mw": 120999.0,
+          "revenue_per_mw": 133906.0,
           "capacity_factor_pct": 11.5,
           "capacity_mw": 65.0,
-          "yoy_change_pct": -63.8,
+          "yoy_change_pct": -60.0,
           "latest_year": 2026
         },
         {
           "project_id": "wallgrove-grid-battery-project",
           "name": "Wallgrove Grid Battery project",
-          "revenue_per_mw": 106480.0,
-          "capacity_factor_pct": 8.2,
+          "revenue_per_mw": 117237.0,
+          "capacity_factor_pct": 8.3,
           "capacity_mw": 50.0,
-          "yoy_change_pct": -68.1,
+          "yoy_change_pct": -64.8,
           "latest_year": 2026
         },
         {
           "project_id": "eraring-big-battery",
           "name": "Eraring Big Battery",
-          "revenue_per_mw": 89521.0,
-          "capacity_factor_pct": 8.5,
+          "revenue_per_mw": 97324.0,
+          "capacity_factor_pct": 8.3,
           "capacity_mw": 700.0,
-          "yoy_change_pct": 3246.6,
+          "yoy_change_pct": 3538.3,
           "latest_year": 2026
         },
         {
           "project_id": "eraring-battery",
           "name": "Eraring Battery",
-          "revenue_per_mw": 89521.0,
-          "capacity_factor_pct": 8.5,
+          "revenue_per_mw": 97324.0,
+          "capacity_factor_pct": 8.3,
           "capacity_mw": 700.0,
-          "yoy_change_pct": 3246.6,
+          "yoy_change_pct": 3538.3,
           "latest_year": 2026
         },
         {
           "project_id": "broken-hill-bess",
           "name": "Broken Hill BESS",
-          "revenue_per_mw": 72475.0,
-          "capacity_factor_pct": 6.6,
+          "revenue_per_mw": 81168.0,
+          "capacity_factor_pct": 6.7,
           "capacity_mw": 50.0,
-          "yoy_change_pct": -59.3,
+          "yoy_change_pct": -54.4,
           "latest_year": 2026
         },
         {
           "project_id": "waratah-super-battery",
           "name": "Waratah Super Battery",
-          "revenue_per_mw": 56641.0,
-          "capacity_factor_pct": 5.4,
+          "revenue_per_mw": 69440.0,
+          "capacity_factor_pct": 6.0,
           "capacity_mw": 850.0,
-          "yoy_change_pct": 57.9,
+          "yoy_change_pct": 93.6,
           "latest_year": 2026
         }
       ],
@@ -1912,82 +1912,82 @@
         {
           "project_id": "melbourne-renewable-energy-hub-connection-a3",
           "name": "Melbourne Renewable Energy Hub Connection A3",
-          "revenue_per_mw": 207109.0,
+          "revenue_per_mw": 234946.0,
           "capacity_factor_pct": 28.2,
           "capacity_mw": 200.0,
-          "yoy_change_pct": 999.9,
+          "yoy_change_pct": 1147.7,
           "latest_year": 2026
         },
         {
           "project_id": "koorangie-energy-storage-system",
           "name": "Koorangie Energy Storage System",
-          "revenue_per_mw": 133669.0,
-          "capacity_factor_pct": 15.6,
+          "revenue_per_mw": 146034.0,
+          "capacity_factor_pct": 15.4,
           "capacity_mw": 185.0,
-          "yoy_change_pct": -44.9,
+          "yoy_change_pct": -39.8,
           "latest_year": 2026
         },
         {
           "project_id": "rangebank-bess",
           "name": "Rangebank BESS",
-          "revenue_per_mw": 128299.0,
-          "capacity_factor_pct": 15.3,
+          "revenue_per_mw": 140360.0,
+          "capacity_factor_pct": 15.2,
           "capacity_mw": 200.0,
-          "yoy_change_pct": -60.7,
+          "yoy_change_pct": -57.0,
           "latest_year": 2026
         },
         {
           "project_id": "melbourne-renewable-energy-hub-connection-a1",
           "name": "Melbourne Renewable Energy Hub Connection A1",
-          "revenue_per_mw": 114504.0,
-          "capacity_factor_pct": 14.2,
+          "revenue_per_mw": 128622.0,
+          "capacity_factor_pct": 14.4,
           "capacity_mw": 200.0,
-          "yoy_change_pct": 238.6,
+          "yoy_change_pct": 280.3,
           "latest_year": 2026
         },
         {
           "project_id": "melbourne-renewable-energy-hub-connection-a2",
           "name": "Melbourne Renewable Energy Hub Connection A2",
-          "revenue_per_mw": 113165.0,
-          "capacity_factor_pct": 14.3,
+          "revenue_per_mw": 126680.0,
+          "capacity_factor_pct": 14.4,
           "capacity_mw": 200.0,
-          "yoy_change_pct": 534.8,
+          "yoy_change_pct": 610.6,
           "latest_year": 2026
         },
         {
           "project_id": "latrobe-valley-bess",
           "name": "LaTrobe Valley BESS",
-          "revenue_per_mw": 63835.0,
-          "capacity_factor_pct": 8.3,
+          "revenue_per_mw": 68859.0,
+          "capacity_factor_pct": 8.1,
           "capacity_mw": 200.0,
-          "yoy_change_pct": -19.5,
+          "yoy_change_pct": -13.2,
           "latest_year": 2026
         },
         {
           "project_id": "victorian-big-battery",
           "name": "Victorian Big Battery",
-          "revenue_per_mw": 63546.0,
-          "capacity_factor_pct": 8.4,
+          "revenue_per_mw": 67622.0,
+          "capacity_factor_pct": 8.1,
           "capacity_mw": 300.0,
-          "yoy_change_pct": -66.2,
+          "yoy_change_pct": -64.0,
           "latest_year": 2026
         },
         {
           "project_id": "hazelwood-battery-energy-storage-system-hbess",
           "name": "Hazelwood Battery Energy Storage System (HBESS)",
-          "revenue_per_mw": 49907.0,
+          "revenue_per_mw": 55960.0,
           "capacity_factor_pct": 6.5,
           "capacity_mw": 150.0,
-          "yoy_change_pct": -67.1,
+          "yoy_change_pct": -63.1,
           "latest_year": 2026
         },
         {
           "project_id": "ballarat-energy-storage-system",
           "name": "Ballarat Energy Storage System",
-          "revenue_per_mw": 36516.0,
-          "capacity_factor_pct": 4.4,
+          "revenue_per_mw": 39344.0,
+          "capacity_factor_pct": 4.3,
           "capacity_mw": 30.0,
-          "yoy_change_pct": -64.8,
+          "yoy_change_pct": -62.1,
           "latest_year": 2026
         }
       ],
@@ -1995,55 +1995,55 @@
         {
           "project_id": "mannum-bess",
           "name": "Mannum BESS",
-          "revenue_per_mw": 225644.0,
-          "capacity_factor_pct": 15.5,
+          "revenue_per_mw": 240008.0,
+          "capacity_factor_pct": 15.6,
           "capacity_mw": 100.0,
-          "yoy_change_pct": 478.5,
+          "yoy_change_pct": 515.4,
           "latest_year": 2026
         },
         {
           "project_id": "blyth-bess",
           "name": "Blyth BESS",
-          "revenue_per_mw": 196743.0,
-          "capacity_factor_pct": 14.9,
+          "revenue_per_mw": 205510.0,
+          "capacity_factor_pct": 14.6,
           "capacity_mw": 200.0,
-          "yoy_change_pct": -30.4,
+          "yoy_change_pct": -27.3,
           "latest_year": 2026
         },
         {
           "project_id": "torrens-island-bess",
           "name": "Torrens Island BESS",
-          "revenue_per_mw": 103884.0,
+          "revenue_per_mw": 109874.0,
           "capacity_factor_pct": 7.2,
           "capacity_mw": 250.0,
-          "yoy_change_pct": -41.1,
+          "yoy_change_pct": -37.7,
           "latest_year": 2026
         },
         {
           "project_id": "dalrymple-bess",
           "name": "Dalrymple BESS",
-          "revenue_per_mw": 34145.0,
-          "capacity_factor_pct": 1.8,
+          "revenue_per_mw": 37174.0,
+          "capacity_factor_pct": 1.9,
           "capacity_mw": 30.0,
-          "yoy_change_pct": -15.6,
+          "yoy_change_pct": -8.1,
           "latest_year": 2026
         },
         {
           "project_id": "hornsdale-power-reserve",
           "name": "Hornsdale Power Reserve",
-          "revenue_per_mw": 18505.0,
+          "revenue_per_mw": 19704.0,
           "capacity_factor_pct": 1.3,
           "capacity_mw": 194.0,
-          "yoy_change_pct": -46.0,
+          "yoy_change_pct": -42.5,
           "latest_year": 2026
         },
         {
           "project_id": "hornsdale-power-reserve-unit-1",
           "name": "Hornsdale Power Reserve Unit 1",
-          "revenue_per_mw": 18505.0,
+          "revenue_per_mw": 19704.0,
           "capacity_factor_pct": 1.3,
           "capacity_mw": 150.0,
-          "yoy_change_pct": -46.0,
+          "yoy_change_pct": -42.5,
           "latest_year": 2026
         }
       ],
@@ -2051,73 +2051,73 @@
         {
           "project_id": "brendale-bess",
           "name": "Brendale BESS",
-          "revenue_per_mw": 154030.0,
-          "capacity_factor_pct": 17.4,
+          "revenue_per_mw": 169536.0,
+          "capacity_factor_pct": 17.2,
           "capacity_mw": 205.0,
-          "yoy_change_pct": 718.0,
+          "yoy_change_pct": 800.3,
           "latest_year": 2026
         },
         {
           "project_id": "ulinda-park-bess",
           "name": "Ulinda Park BESS",
-          "revenue_per_mw": 141264.0,
-          "capacity_factor_pct": 16.2,
+          "revenue_per_mw": 156309.0,
+          "capacity_factor_pct": 16.0,
           "capacity_mw": 155.0,
-          "yoy_change_pct": 378.2,
+          "yoy_change_pct": 429.1,
           "latest_year": 2026
         },
         {
           "project_id": "bouldercombe-battery-project",
           "name": "Bouldercombe Battery project",
-          "revenue_per_mw": 120396.0,
+          "revenue_per_mw": 134579.0,
           "capacity_factor_pct": 13.6,
           "capacity_mw": 50.0,
-          "yoy_change_pct": -59.5,
+          "yoy_change_pct": -54.7,
           "latest_year": 2026
         },
         {
           "project_id": "tarong-bess-stanwell",
           "name": "Tarong BESS - Stanwell",
-          "revenue_per_mw": 109606.0,
-          "capacity_factor_pct": 13.4,
+          "revenue_per_mw": 125234.0,
+          "capacity_factor_pct": 13.6,
           "capacity_mw": 300.0,
-          "yoy_change_pct": 1081.9,
+          "yoy_change_pct": 1250.4,
           "latest_year": 2026
         },
         {
           "project_id": "greenbank-bess",
           "name": "Greenbank BESS",
-          "revenue_per_mw": 105098.0,
-          "capacity_factor_pct": 11.8,
+          "revenue_per_mw": 120211.0,
+          "capacity_factor_pct": 12.1,
           "capacity_mw": 200.0,
-          "yoy_change_pct": -6.9,
+          "yoy_change_pct": 6.5,
           "latest_year": 2026
         },
         {
           "project_id": "wandoan-south-bess",
           "name": "Wandoan South BESS",
-          "revenue_per_mw": 104273.0,
-          "capacity_factor_pct": 11.6,
+          "revenue_per_mw": 115689.0,
+          "capacity_factor_pct": 11.5,
           "capacity_mw": 100.0,
-          "yoy_change_pct": -56.1,
+          "yoy_change_pct": -51.3,
           "latest_year": 2026
         },
         {
           "project_id": "chinchilla-bess",
           "name": "Chinchilla BESS",
-          "revenue_per_mw": 96828.0,
-          "capacity_factor_pct": 10.7,
+          "revenue_per_mw": 109551.0,
+          "capacity_factor_pct": 10.8,
           "capacity_mw": 100.0,
-          "yoy_change_pct": -62.2,
+          "yoy_change_pct": -57.3,
           "latest_year": 2026
         },
         {
           "project_id": "supernode-bess",
           "name": "Supernode BESS",
-          "revenue_per_mw": 21348.0,
-          "capacity_factor_pct": 2.5,
+          "revenue_per_mw": 23363.0,
+          "capacity_factor_pct": 2.4,
           "capacity_mw": 1300.0,
-          "yoy_change_pct": 2220.4,
+          "yoy_change_pct": 2439.5,
           "latest_year": 2026
         }
       ]
@@ -2127,10 +2127,10 @@
         {
           "project_id": "new-england-solar-farm",
           "name": "New England Solar Farm",
-          "revenue_per_mw": 40579.0,
-          "capacity_factor_pct": 11.9,
+          "revenue_per_mw": 48013.0,
+          "capacity_factor_pct": 12.0,
           "capacity_mw": 720.0,
-          "yoy_change_pct": -18.9,
+          "yoy_change_pct": -4.1,
           "latest_year": 2026
         }
       ]
@@ -2140,91 +2140,91 @@
         {
           "project_id": "kiata-wind-farm",
           "name": "Kiata Wind Farm",
-          "revenue_per_mw": 123519.0,
-          "capacity_factor_pct": 37.0,
+          "revenue_per_mw": 143392.0,
+          "capacity_factor_pct": 37.1,
           "capacity_mw": 31.0,
-          "yoy_change_pct": -48.5,
+          "yoy_change_pct": -40.2,
           "latest_year": 2026
         },
         {
           "project_id": "cherry-tree-wind-farm",
           "name": "Cherry Tree Wind Farm",
-          "revenue_per_mw": 100676.0,
-          "capacity_factor_pct": 30.4,
+          "revenue_per_mw": 119543.0,
+          "capacity_factor_pct": 30.6,
           "capacity_mw": 57.6,
-          "yoy_change_pct": -43.9,
+          "yoy_change_pct": -33.4,
           "latest_year": 2026
         },
         {
           "project_id": "hawkesdale-wind-farm",
           "name": "Hawkesdale Wind Farm",
-          "revenue_per_mw": 98916.0,
-          "capacity_factor_pct": 32.5,
+          "revenue_per_mw": 112178.0,
+          "capacity_factor_pct": 31.9,
           "capacity_mw": 89.5,
-          "yoy_change_pct": -43.7,
+          "yoy_change_pct": -36.2,
           "latest_year": 2026
         },
         {
           "project_id": "bald-hills-wind-farm",
           "name": "Bald Hills Wind Farm",
-          "revenue_per_mw": 91869.0,
-          "capacity_factor_pct": 34.4,
+          "revenue_per_mw": 102494.0,
+          "capacity_factor_pct": 34.0,
           "capacity_mw": 106.0,
-          "yoy_change_pct": -44.5,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "crowlands-wind-farm",
-          "name": "Crowlands Wind Farm",
-          "revenue_per_mw": 81523.0,
-          "capacity_factor_pct": 30.4,
-          "capacity_mw": 79.95,
-          "yoy_change_pct": -39.9,
+          "yoy_change_pct": -38.1,
           "latest_year": 2026
         },
         {
           "project_id": "murra-warra-wind-farm-stage-1",
           "name": "Murra Warra Wind Farm - stage 1",
-          "revenue_per_mw": 80088.0,
-          "capacity_factor_pct": 23.8,
+          "revenue_per_mw": 96178.0,
+          "capacity_factor_pct": 24.2,
           "capacity_mw": 225.7,
-          "yoy_change_pct": -47.7,
+          "yoy_change_pct": -37.2,
           "latest_year": 2026
         },
         {
           "project_id": "murra-warra-wind-farm-stage-2",
           "name": "Murra Warra Wind Farm - stage 2",
-          "revenue_per_mw": 80088.0,
-          "capacity_factor_pct": 23.8,
+          "revenue_per_mw": 96178.0,
+          "capacity_factor_pct": 24.2,
           "capacity_mw": 209.0,
-          "yoy_change_pct": -47.7,
+          "yoy_change_pct": -37.2,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "crowlands-wind-farm",
+          "name": "Crowlands Wind Farm",
+          "revenue_per_mw": 94890.0,
+          "capacity_factor_pct": 30.1,
+          "capacity_mw": 79.95,
+          "yoy_change_pct": -30.1,
           "latest_year": 2026
         },
         {
           "project_id": "waubra",
           "name": "Waubra",
-          "revenue_per_mw": 77014.0,
-          "capacity_factor_pct": 32.1,
+          "revenue_per_mw": 89029.0,
+          "capacity_factor_pct": 31.7,
           "capacity_mw": 192.0,
-          "yoy_change_pct": -41.9,
+          "yoy_change_pct": -32.8,
           "latest_year": 2026
         },
         {
           "project_id": "portland-wind-farm",
           "name": "Portland Wind Farm",
-          "revenue_per_mw": 75641.0,
-          "capacity_factor_pct": 28.7,
+          "revenue_per_mw": 87595.0,
+          "capacity_factor_pct": 28.5,
           "capacity_mw": 151.7,
-          "yoy_change_pct": -43.2,
+          "yoy_change_pct": -34.2,
           "latest_year": 2026
         },
         {
           "project_id": "salt-creek-wind-farm",
           "name": "Salt Creek Wind Farm",
-          "revenue_per_mw": 74183.0,
-          "capacity_factor_pct": 22.0,
+          "revenue_per_mw": 84981.0,
+          "capacity_factor_pct": 21.9,
           "capacity_mw": 54.0,
-          "yoy_change_pct": -47.9,
+          "yoy_change_pct": -40.3,
           "latest_year": 2026
         }
       ],
@@ -2232,46 +2232,46 @@
         {
           "project_id": "dulacca-wind-farm",
           "name": "Dulacca Wind Farm",
-          "revenue_per_mw": 204889.0,
-          "capacity_factor_pct": 39.1,
+          "revenue_per_mw": 228374.0,
+          "capacity_factor_pct": 38.8,
           "capacity_mw": 180.6,
-          "yoy_change_pct": -28.7,
+          "yoy_change_pct": -20.5,
           "latest_year": 2026
         },
         {
           "project_id": "kennedy-energy-park-phase-1-wind",
           "name": "Kennedy Energy Park - Phase 1 - Wind",
-          "revenue_per_mw": 183894.0,
-          "capacity_factor_pct": 38.7,
+          "revenue_per_mw": 203829.0,
+          "capacity_factor_pct": 37.9,
           "capacity_mw": 43.3,
-          "yoy_change_pct": -38.1,
+          "yoy_change_pct": -31.3,
           "latest_year": 2026
         },
         {
           "project_id": "coopers-gap-wind-farm",
           "name": "Coopers Gap Wind Farm",
-          "revenue_per_mw": 173882.0,
-          "capacity_factor_pct": 33.6,
+          "revenue_per_mw": 193837.0,
+          "capacity_factor_pct": 33.3,
           "capacity_mw": 453.0,
-          "yoy_change_pct": -31.5,
+          "yoy_change_pct": -23.7,
           "latest_year": 2026
         },
         {
           "project_id": "mount-emerald",
           "name": "Mount Emerald",
-          "revenue_per_mw": 154924.0,
-          "capacity_factor_pct": 31.1,
+          "revenue_per_mw": 168438.0,
+          "capacity_factor_pct": 30.1,
           "capacity_mw": 180.5,
-          "yoy_change_pct": -14.9,
+          "yoy_change_pct": -7.5,
           "latest_year": 2026
         },
         {
           "project_id": "kaban-wind-farm",
           "name": "Kaban Wind Farm",
-          "revenue_per_mw": 146731.0,
-          "capacity_factor_pct": 28.9,
+          "revenue_per_mw": 161597.0,
+          "capacity_factor_pct": 28.4,
           "capacity_mw": 152.0,
-          "yoy_change_pct": -14.9,
+          "yoy_change_pct": -6.3,
           "latest_year": 2026
         }
       ],
@@ -2279,91 +2279,91 @@
         {
           "project_id": "cullerin-range-wind-farm",
           "name": "Cullerin Range Wind Farm",
-          "revenue_per_mw": 196548.0,
+          "revenue_per_mw": 220588.0,
           "capacity_factor_pct": 36.1,
           "capacity_mw": 30.0,
-          "yoy_change_pct": -34.1,
+          "yoy_change_pct": -26.0,
           "latest_year": 2026
         },
         {
           "project_id": "sapphire-wind-farm",
           "name": "Sapphire Wind Farm",
-          "revenue_per_mw": 191701.0,
-          "capacity_factor_pct": 34.1,
+          "revenue_per_mw": 211810.0,
+          "capacity_factor_pct": 33.4,
           "capacity_mw": 270.0,
-          "yoy_change_pct": -26.5,
+          "yoy_change_pct": -18.7,
           "latest_year": 2026
         },
         {
           "project_id": "gunning-wind-farm",
           "name": "Gunning Wind Farm",
-          "revenue_per_mw": 188078.0,
-          "capacity_factor_pct": 35.5,
+          "revenue_per_mw": 210951.0,
+          "capacity_factor_pct": 35.3,
           "capacity_mw": 46.5,
-          "yoy_change_pct": -33.3,
+          "yoy_change_pct": -25.2,
           "latest_year": 2026
         },
         {
           "project_id": "gullen-range-wind-farm-2",
           "name": "Gullen Range Wind Farm 2",
-          "revenue_per_mw": 180556.0,
-          "capacity_factor_pct": 36.5,
+          "revenue_per_mw": 204314.0,
+          "capacity_factor_pct": 36.4,
           "capacity_mw": 110.67,
-          "yoy_change_pct": -32.5,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "white-rock-wind-farm-stage-1",
-          "name": "White Rock Wind Farm - Stage 1",
-          "revenue_per_mw": 179612.0,
-          "capacity_factor_pct": 32.6,
-          "capacity_mw": 175.0,
-          "yoy_change_pct": -33.2,
+          "yoy_change_pct": -23.6,
           "latest_year": 2026
         },
         {
           "project_id": "bodangora-wind-farm",
           "name": "Bodangora Wind Farm",
-          "revenue_per_mw": 178606.0,
+          "revenue_per_mw": 201641.0,
           "capacity_factor_pct": 32.0,
           "capacity_mw": 111.3,
-          "yoy_change_pct": -23.8,
+          "yoy_change_pct": -14.0,
           "latest_year": 2026
         },
         {
           "project_id": "boco-rock-wind-farm",
           "name": "Boco Rock Wind Farm",
-          "revenue_per_mw": 176169.0,
-          "capacity_factor_pct": 32.9,
+          "revenue_per_mw": 199773.0,
+          "capacity_factor_pct": 33.0,
           "capacity_mw": 113.0,
-          "yoy_change_pct": -29.7,
+          "yoy_change_pct": -20.3,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "white-rock-wind-farm-stage-1",
+          "name": "White Rock Wind Farm - Stage 1",
+          "revenue_per_mw": 194958.0,
+          "capacity_factor_pct": 31.6,
+          "capacity_mw": 175.0,
+          "yoy_change_pct": -27.5,
           "latest_year": 2026
         },
         {
           "project_id": "woodlawn-wind-farm",
           "name": "Woodlawn Wind Farm",
-          "revenue_per_mw": 167858.0,
-          "capacity_factor_pct": 30.5,
+          "revenue_per_mw": 187259.0,
+          "capacity_factor_pct": 30.4,
           "capacity_mw": 48.3,
-          "yoy_change_pct": -32.0,
+          "yoy_change_pct": -24.1,
           "latest_year": 2026
         },
         {
           "project_id": "rye-park-wind-farm",
           "name": "Rye Park Wind Farm",
-          "revenue_per_mw": 158195.0,
+          "revenue_per_mw": 179507.0,
           "capacity_factor_pct": 31.4,
           "capacity_mw": 396.0,
-          "yoy_change_pct": -34.9,
+          "yoy_change_pct": -26.1,
           "latest_year": 2026
         },
         {
           "project_id": "bango-973-wind-farm",
           "name": "Bango 973 Wind Farm",
-          "revenue_per_mw": 153729.0,
-          "capacity_factor_pct": 28.2,
+          "revenue_per_mw": 172253.0,
+          "capacity_factor_pct": 28.0,
           "capacity_mw": 159.0,
-          "yoy_change_pct": -35.3,
+          "yoy_change_pct": -27.6,
           "latest_year": 2026
         }
       ],
@@ -2371,91 +2371,91 @@
         {
           "project_id": "clements-gap-wind-farm",
           "name": "Clements Gap Wind Farm",
-          "revenue_per_mw": 175284.0,
-          "capacity_factor_pct": 41.4,
+          "revenue_per_mw": 207362.0,
+          "capacity_factor_pct": 42.6,
           "capacity_mw": 57.0,
-          "yoy_change_pct": 13.0,
+          "yoy_change_pct": 33.6,
           "latest_year": 2026
         },
         {
           "project_id": "cathedral-rocks",
           "name": "Cathedral Rocks",
-          "revenue_per_mw": 153297.0,
-          "capacity_factor_pct": 25.0,
+          "revenue_per_mw": 164006.0,
+          "capacity_factor_pct": 24.0,
           "capacity_mw": 66.0,
-          "yoy_change_pct": -4.3,
+          "yoy_change_pct": 2.4,
           "latest_year": 2026
         },
         {
           "project_id": "wattle-point",
           "name": "Wattle Point",
-          "revenue_per_mw": 137057.0,
-          "capacity_factor_pct": 24.6,
+          "revenue_per_mw": 148654.0,
+          "capacity_factor_pct": 23.9,
           "capacity_mw": 91.0,
-          "yoy_change_pct": -2.5,
+          "yoy_change_pct": 5.7,
           "latest_year": 2026
         },
         {
           "project_id": "starfish-hill",
           "name": "Starfish Hill",
-          "revenue_per_mw": 128007.0,
+          "revenue_per_mw": 144215.0,
           "capacity_factor_pct": 28.5,
           "capacity_mw": 34.5,
-          "yoy_change_pct": 6.6,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "snowtown-wind-farm",
-          "name": "Snowtown Wind Farm",
-          "revenue_per_mw": 123126.0,
-          "capacity_factor_pct": 30.8,
-          "capacity_mw": 98.7,
-          "yoy_change_pct": -37.5,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "hornsdale-wind-farm-stage-1",
-          "name": "Hornsdale Wind Farm Stage 1",
-          "revenue_per_mw": 118661.0,
-          "capacity_factor_pct": 38.0,
-          "capacity_mw": 100.0,
-          "yoy_change_pct": -30.5,
+          "yoy_change_pct": 20.1,
           "latest_year": 2026
         },
         {
           "project_id": "lincoln-gap-wind-farm-stage-1",
           "name": "Lincoln Gap Wind Farm - stage 1",
-          "revenue_per_mw": 118000.0,
-          "capacity_factor_pct": 26.4,
+          "revenue_per_mw": 138117.0,
+          "capacity_factor_pct": 26.6,
           "capacity_mw": 126.0,
-          "yoy_change_pct": -28.8,
+          "yoy_change_pct": -16.7,
           "latest_year": 2026
         },
         {
           "project_id": "lincoln-gap-wind-farm-stage-2",
           "name": "Lincoln Gap Wind Farm - Stage 2",
-          "revenue_per_mw": 118000.0,
-          "capacity_factor_pct": 26.4,
+          "revenue_per_mw": 138117.0,
+          "capacity_factor_pct": 26.6,
           "capacity_mw": 86.0,
-          "yoy_change_pct": -28.8,
+          "yoy_change_pct": -16.7,
           "latest_year": 2026
         },
         {
-          "project_id": "mt-millar-wind-farm",
-          "name": "Mt Millar Wind Farm",
-          "revenue_per_mw": 115245.0,
-          "capacity_factor_pct": 24.1,
-          "capacity_mw": 70.0,
-          "yoy_change_pct": -27.1,
+          "project_id": "hornsdale-wind-farm-stage-1",
+          "name": "Hornsdale Wind Farm Stage 1",
+          "revenue_per_mw": 137810.0,
+          "capacity_factor_pct": 38.3,
+          "capacity_mw": 100.0,
+          "yoy_change_pct": -19.3,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "snowtown-wind-farm",
+          "name": "Snowtown Wind Farm",
+          "revenue_per_mw": 137528.0,
+          "capacity_factor_pct": 30.0,
+          "capacity_mw": 98.7,
+          "yoy_change_pct": -30.2,
           "latest_year": 2026
         },
         {
           "project_id": "goyder-south-wind-farm-1b",
           "name": "Goyder South Wind Farm 1B",
-          "revenue_per_mw": 112613.0,
-          "capacity_factor_pct": 30.9,
+          "revenue_per_mw": 131249.0,
+          "capacity_factor_pct": 30.8,
           "capacity_mw": 203.5,
-          "yoy_change_pct": -21.7,
+          "yoy_change_pct": -8.8,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "goyder-south-wind-farm-1a",
+          "name": "Goyder South Wind Farm 1A",
+          "revenue_per_mw": 131249.0,
+          "capacity_factor_pct": 30.8,
+          "capacity_mw": 209.0,
+          "yoy_change_pct": -8.8,
           "latest_year": 2026
         }
       ],
@@ -2463,37 +2463,37 @@
         {
           "project_id": "cattle-hill-wind-farm",
           "name": "Cattle Hill Wind Farm",
-          "revenue_per_mw": 191886.0,
-          "capacity_factor_pct": 37.9,
+          "revenue_per_mw": 205429.0,
+          "capacity_factor_pct": 36.9,
           "capacity_mw": 144.0,
-          "yoy_change_pct": -20.1,
+          "yoy_change_pct": -14.5,
           "latest_year": 2026
         },
         {
           "project_id": "woolnorth-studland-bay-bluff-point",
           "name": "Woolnorth Studland Bay / Bluff Point",
-          "revenue_per_mw": 176953.0,
+          "revenue_per_mw": 195623.0,
           "capacity_factor_pct": 36.0,
           "capacity_mw": 138.0,
-          "yoy_change_pct": -29.5,
+          "yoy_change_pct": -22.1,
           "latest_year": 2026
         },
         {
           "project_id": "granville-harbour-wind-farm",
           "name": "Granville Harbour Wind Farm",
-          "revenue_per_mw": 175194.0,
-          "capacity_factor_pct": 37.4,
+          "revenue_per_mw": 188632.0,
+          "capacity_factor_pct": 36.6,
           "capacity_mw": 111.0,
-          "yoy_change_pct": -24.8,
+          "yoy_change_pct": -19.0,
           "latest_year": 2026
         },
         {
           "project_id": "musselroe-wind-farm",
           "name": "Musselroe Wind Farm",
-          "revenue_per_mw": 166595.0,
+          "revenue_per_mw": 183888.0,
           "capacity_factor_pct": 33.6,
           "capacity_mw": 168.0,
-          "yoy_change_pct": -28.8,
+          "yoy_change_pct": -21.5,
           "latest_year": 2026
         }
       ]
@@ -2503,91 +2503,91 @@
         {
           "project_id": "gunnedah-solar-farm",
           "name": "Gunnedah Solar Farm",
-          "revenue_per_mw": 99534.0,
-          "capacity_factor_pct": 22.4,
+          "revenue_per_mw": 113945.0,
+          "capacity_factor_pct": 22.7,
           "capacity_mw": 110.0,
-          "yoy_change_pct": 5.1,
+          "yoy_change_pct": 20.4,
           "latest_year": 2026
         },
         {
           "project_id": "stubbo-solar-farm",
           "name": "Stubbo Solar Farm",
-          "revenue_per_mw": 94898.0,
-          "capacity_factor_pct": 27.4,
+          "revenue_per_mw": 109184.0,
+          "capacity_factor_pct": 27.7,
           "capacity_mw": 400.0,
-          "yoy_change_pct": 62.4,
+          "yoy_change_pct": 86.8,
           "latest_year": 2026
         },
         {
           "project_id": "hillston-sun-farm",
           "name": "Hillston Sun Farm",
-          "revenue_per_mw": 88141.0,
-          "capacity_factor_pct": 24.4,
+          "revenue_per_mw": 103853.0,
+          "capacity_factor_pct": 24.8,
           "capacity_mw": 85.0,
-          "yoy_change_pct": -17.3,
+          "yoy_change_pct": -2.5,
           "latest_year": 2026
         },
         {
           "project_id": "moree-solar-farm",
           "name": "Moree Solar Farm",
-          "revenue_per_mw": 85181.0,
-          "capacity_factor_pct": 23.6,
+          "revenue_per_mw": 97452.0,
+          "capacity_factor_pct": 23.5,
           "capacity_mw": 56.0,
-          "yoy_change_pct": -13.9,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "corowa-solar-farm",
-          "name": "Corowa Solar Farm",
-          "revenue_per_mw": 82204.0,
-          "capacity_factor_pct": 22.9,
-          "capacity_mw": 30.0,
-          "yoy_change_pct": -23.8,
+          "yoy_change_pct": -1.6,
           "latest_year": 2026
         },
         {
           "project_id": "wellington-north-solar-farm-lightsource",
           "name": "Wellington North Solar Farm (Lightsource)",
-          "revenue_per_mw": 82184.0,
-          "capacity_factor_pct": 24.7,
+          "revenue_per_mw": 95301.0,
+          "capacity_factor_pct": 25.1,
           "capacity_mw": 330.0,
-          "yoy_change_pct": -8.7,
+          "yoy_change_pct": 5.9,
           "latest_year": 2026
         },
         {
-          "project_id": "wollar-solar-farm",
-          "name": "Wollar Solar Farm",
-          "revenue_per_mw": 79187.0,
-          "capacity_factor_pct": 22.7,
-          "capacity_mw": 280.0,
-          "yoy_change_pct": 140.4,
+          "project_id": "corowa-solar-farm",
+          "name": "Corowa Solar Farm",
+          "revenue_per_mw": 94670.0,
+          "capacity_factor_pct": 22.9,
+          "capacity_mw": 30.0,
+          "yoy_change_pct": -12.3,
           "latest_year": 2026
         },
         {
           "project_id": "metz-solar-farm",
           "name": "Metz Solar Farm",
-          "revenue_per_mw": 78124.0,
-          "capacity_factor_pct": 21.8,
+          "revenue_per_mw": 93909.0,
+          "capacity_factor_pct": 22.4,
           "capacity_mw": 115.0,
-          "yoy_change_pct": -13.6,
+          "yoy_change_pct": 3.8,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "wollar-solar-farm",
+          "name": "Wollar Solar Farm",
+          "revenue_per_mw": 91608.0,
+          "capacity_factor_pct": 23.0,
+          "capacity_mw": 280.0,
+          "yoy_change_pct": 178.1,
           "latest_year": 2026
         },
         {
           "project_id": "wyalong-solar-farm",
           "name": "Wyalong Solar Farm",
-          "revenue_per_mw": 77223.0,
-          "capacity_factor_pct": 21.4,
+          "revenue_per_mw": 90959.0,
+          "capacity_factor_pct": 21.6,
           "capacity_mw": 53.0,
-          "yoy_change_pct": -10.2,
+          "yoy_change_pct": 5.8,
           "latest_year": 2026
         },
         {
           "project_id": "coleambally-solar-farm",
           "name": "Coleambally Solar Farm",
-          "revenue_per_mw": 75797.0,
-          "capacity_factor_pct": 20.9,
+          "revenue_per_mw": 89700.0,
+          "capacity_factor_pct": 21.2,
           "capacity_mw": 150.0,
-          "yoy_change_pct": -13.2,
+          "yoy_change_pct": 2.7,
           "latest_year": 2026
         }
       ],
@@ -2595,91 +2595,91 @@
         {
           "project_id": "western-downs-green-power-hub-pl",
           "name": "Western Downs Green Power Hub P/L",
-          "revenue_per_mw": 64719.0,
-          "capacity_factor_pct": 28.4,
+          "revenue_per_mw": 75440.0,
+          "capacity_factor_pct": 28.9,
           "capacity_mw": 400.0,
-          "yoy_change_pct": 27.3,
+          "yoy_change_pct": 48.4,
           "latest_year": 2026
         },
         {
           "project_id": "columboola-solar-farm",
           "name": "Columboola Solar Farm",
-          "revenue_per_mw": 62143.0,
-          "capacity_factor_pct": 28.5,
+          "revenue_per_mw": 72889.0,
+          "capacity_factor_pct": 29.0,
           "capacity_mw": 162.0,
-          "yoy_change_pct": 56.4,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "moura-solar-farm",
-          "name": "Moura Solar Farm",
-          "revenue_per_mw": 60934.0,
-          "capacity_factor_pct": 26.8,
-          "capacity_mw": 82.0,
-          "yoy_change_pct": 24.0,
+          "yoy_change_pct": 83.4,
           "latest_year": 2026
         },
         {
           "project_id": "haughton-solar-farm-stage-1",
           "name": "Haughton Solar Farm Stage 1",
-          "revenue_per_mw": 59784.0,
-          "capacity_factor_pct": 23.6,
+          "revenue_per_mw": 71002.0,
+          "capacity_factor_pct": 24.3,
           "capacity_mw": 100.0,
-          "yoy_change_pct": 15.3,
+          "yoy_change_pct": 36.9,
           "latest_year": 2026
         },
         {
-          "project_id": "kingaroy-solar-farm",
-          "name": "Kingaroy Solar Farm",
-          "revenue_per_mw": 58125.0,
-          "capacity_factor_pct": 23.8,
-          "capacity_mw": 40.0,
-          "yoy_change_pct": 27.1,
+          "project_id": "moura-solar-farm",
+          "name": "Moura Solar Farm",
+          "revenue_per_mw": 70128.0,
+          "capacity_factor_pct": 27.0,
+          "capacity_mw": 82.0,
+          "yoy_change_pct": 42.8,
           "latest_year": 2026
         },
         {
           "project_id": "rugby-run-solar-farm",
           "name": "Rugby Run Solar Farm",
-          "revenue_per_mw": 57706.0,
-          "capacity_factor_pct": 21.2,
+          "revenue_per_mw": 68191.0,
+          "capacity_factor_pct": 22.0,
           "capacity_mw": 65.0,
-          "yoy_change_pct": -9.7,
+          "yoy_change_pct": 6.7,
           "latest_year": 2026
         },
         {
           "project_id": "clare-solar-farm",
           "name": "Clare Solar Farm",
-          "revenue_per_mw": 57300.0,
-          "capacity_factor_pct": 19.6,
+          "revenue_per_mw": 67975.0,
+          "capacity_factor_pct": 20.3,
           "capacity_mw": 100.0,
-          "yoy_change_pct": -14.9,
+          "yoy_change_pct": 1.0,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "kingaroy-solar-farm",
+          "name": "Kingaroy Solar Farm",
+          "revenue_per_mw": 67559.0,
+          "capacity_factor_pct": 24.1,
+          "capacity_mw": 40.0,
+          "yoy_change_pct": 47.8,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "woolooga-solar-farm",
+          "name": "Woolooga Solar Farm",
+          "revenue_per_mw": 67320.0,
+          "capacity_factor_pct": 21.5,
+          "capacity_mw": 176.0,
+          "yoy_change_pct": 75.9,
           "latest_year": 2026
         },
         {
           "project_id": "kidston-solar-project-phase-one",
           "name": "Kidston Solar Project Phase One",
-          "revenue_per_mw": 55785.0,
-          "capacity_factor_pct": 19.7,
+          "revenue_per_mw": 61929.0,
+          "capacity_factor_pct": 19.5,
           "capacity_mw": 50.0,
-          "yoy_change_pct": -24.2,
+          "yoy_change_pct": -15.8,
           "latest_year": 2026
         },
         {
           "project_id": "oakey-2-solar-farm",
           "name": "Oakey 2 Solar Farm",
-          "revenue_per_mw": 52084.0,
-          "capacity_factor_pct": 20.2,
+          "revenue_per_mw": 60973.0,
+          "capacity_factor_pct": 20.9,
           "capacity_mw": 55.0,
-          "yoy_change_pct": 9.7,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "edenvale-solar-park",
-          "name": "Edenvale Solar Park.",
-          "revenue_per_mw": 52017.0,
-          "capacity_factor_pct": 23.8,
-          "capacity_mw": 180.0,
-          "yoy_change_pct": 18.5,
+          "yoy_change_pct": 28.4,
           "latest_year": 2026
         }
       ],
@@ -2687,91 +2687,91 @@
         {
           "project_id": "girgarre-solar-farm",
           "name": "Girgarre Solar Farm",
-          "revenue_per_mw": 45131.0,
-          "capacity_factor_pct": 16.3,
+          "revenue_per_mw": 53009.0,
+          "capacity_factor_pct": 17.1,
           "capacity_mw": 76.0,
-          "yoy_change_pct": -35.6,
+          "yoy_change_pct": -24.4,
           "latest_year": 2026
         },
         {
           "project_id": "glenrowan-west-solar-farm",
           "name": "Glenrowan West Solar Farm",
-          "revenue_per_mw": 44117.0,
-          "capacity_factor_pct": 16.2,
+          "revenue_per_mw": 51474.0,
+          "capacity_factor_pct": 16.9,
           "capacity_mw": 110.0,
-          "yoy_change_pct": -29.2,
+          "yoy_change_pct": -17.4,
           "latest_year": 2026
         },
         {
           "project_id": "glenrowan-solar-farm",
           "name": "Glenrowan Solar Farm",
-          "revenue_per_mw": 40785.0,
-          "capacity_factor_pct": 25.4,
+          "revenue_per_mw": 47793.0,
+          "capacity_factor_pct": 26.1,
           "capacity_mw": 102.0,
-          "yoy_change_pct": -20.8,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "numurkah-solar-farm",
-          "name": "Numurkah Solar Farm",
-          "revenue_per_mw": 35077.0,
-          "capacity_factor_pct": 13.3,
-          "capacity_mw": 128.0,
-          "yoy_change_pct": -28.5,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "wemen-solar-farm",
-          "name": "Wemen Solar Farm",
-          "revenue_per_mw": 35064.0,
-          "capacity_factor_pct": 19.3,
-          "capacity_mw": 88.0,
-          "yoy_change_pct": -24.0,
+          "yoy_change_pct": -7.2,
           "latest_year": 2026
         },
         {
           "project_id": "kiamal-solar-farm-stage-1",
           "name": "Kiamal Solar Farm - Stage 1",
-          "revenue_per_mw": 34614.0,
-          "capacity_factor_pct": 20.3,
+          "revenue_per_mw": 42403.0,
+          "capacity_factor_pct": 21.5,
           "capacity_mw": 200.0,
-          "yoy_change_pct": -19.4,
+          "yoy_change_pct": -1.3,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "wemen-solar-farm",
+          "name": "Wemen Solar Farm",
+          "revenue_per_mw": 41105.0,
+          "capacity_factor_pct": 19.9,
+          "capacity_mw": 88.0,
+          "yoy_change_pct": -10.9,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "numurkah-solar-farm",
+          "name": "Numurkah Solar Farm",
+          "revenue_per_mw": 40777.0,
+          "capacity_factor_pct": 13.8,
+          "capacity_mw": 128.0,
+          "yoy_change_pct": -16.9,
           "latest_year": 2026
         },
         {
           "project_id": "karadoc-solar-farm",
           "name": "Karadoc Solar Farm",
-          "revenue_per_mw": 34191.0,
-          "capacity_factor_pct": 19.8,
+          "revenue_per_mw": 40057.0,
+          "capacity_factor_pct": 20.3,
           "capacity_mw": 90.0,
-          "yoy_change_pct": -29.7,
-          "latest_year": 2026
-        },
-        {
-          "project_id": "mokoan-solar-farm",
-          "name": "Mokoan Solar Farm",
-          "revenue_per_mw": 33963.0,
-          "capacity_factor_pct": 13.1,
-          "capacity_mw": 58.0,
-          "yoy_change_pct": -11.0,
+          "yoy_change_pct": -17.6,
           "latest_year": 2026
         },
         {
           "project_id": "winton-solar-farm",
           "name": "Winton Solar Farm",
-          "revenue_per_mw": 33311.0,
-          "capacity_factor_pct": 21.4,
+          "revenue_per_mw": 39287.0,
+          "capacity_factor_pct": 21.9,
           "capacity_mw": 85.0,
-          "yoy_change_pct": -28.8,
+          "yoy_change_pct": -16.0,
+          "latest_year": 2026
+        },
+        {
+          "project_id": "mokoan-solar-farm",
+          "name": "Mokoan Solar Farm",
+          "revenue_per_mw": 37995.0,
+          "capacity_factor_pct": 13.2,
+          "capacity_mw": 58.0,
+          "yoy_change_pct": -0.4,
           "latest_year": 2026
         },
         {
           "project_id": "kerang-solar-plant",
           "name": "Kerang Solar Plant",
-          "revenue_per_mw": 32298.0,
-          "capacity_factor_pct": 17.7,
+          "revenue_per_mw": 37650.0,
+          "capacity_factor_pct": 17.1,
           "capacity_mw": 30.0,
-          "yoy_change_pct": 20.0,
+          "yoy_change_pct": 39.9,
           "latest_year": 2026
         }
       ],
@@ -2780,7 +2780,7 @@
           "project_id": "port-augusta-renewable-energy-park-solar",
           "name": "Port Augusta Renewable Energy Park - Solar",
           "revenue_per_mw": 82960.0,
-          "capacity_factor_pct": 19.4,
+          "capacity_factor_pct": 17.6,
           "capacity_mw": 107.0,
           "yoy_change_pct": -46.1,
           "latest_year": 2026
@@ -2788,28 +2788,28 @@
         {
           "project_id": "bungala-two-solar-farm",
           "name": "Bungala Two Solar Farm",
-          "revenue_per_mw": 65103.0,
-          "capacity_factor_pct": 17.3,
+          "revenue_per_mw": 71220.0,
+          "capacity_factor_pct": 17.1,
           "capacity_mw": 110.0,
-          "yoy_change_pct": -15.6,
+          "yoy_change_pct": -7.7,
           "latest_year": 2026
         },
         {
           "project_id": "tailem-bend-solar",
           "name": "Tailem Bend - Solar",
-          "revenue_per_mw": 52476.0,
-          "capacity_factor_pct": 13.0,
+          "revenue_per_mw": 57209.0,
+          "capacity_factor_pct": 12.9,
           "capacity_mw": 95.0,
-          "yoy_change_pct": -10.7,
+          "yoy_change_pct": -2.6,
           "latest_year": 2026
         },
         {
           "project_id": "bungala-one-solar-farm",
           "name": "Bungala One Solar Farm",
-          "revenue_per_mw": 43215.0,
+          "revenue_per_mw": 47836.0,
           "capacity_factor_pct": 10.6,
           "capacity_mw": 110.0,
-          "yoy_change_pct": -44.2,
+          "yoy_change_pct": -38.2,
           "latest_year": 2026
         }
       ]
@@ -2822,9 +2822,9 @@
       "technology": "pumped_hydro",
       "state": "VIC",
       "capacity_mw": 185.0,
-      "latest_revenue_per_mw": 55569.0,
+      "latest_revenue_per_mw": 57282.0,
       "prev_revenue_per_mw": 313961.0,
-      "yoy_change_pct": -82.3,
+      "yoy_change_pct": -81.8,
       "latest_year": 2026
     },
     {
@@ -2833,20 +2833,9 @@
       "technology": "pumped_hydro",
       "state": "TAS",
       "capacity_mw": 87.0,
-      "latest_revenue_per_mw": 75857.0,
+      "latest_revenue_per_mw": 78462.0,
       "prev_revenue_per_mw": 331582.0,
-      "yoy_change_pct": -77.1,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "eildon",
-      "name": "Eildon",
-      "technology": "pumped_hydro",
-      "state": "VIC",
-      "capacity_mw": 120.0,
-      "latest_revenue_per_mw": 62282.0,
-      "prev_revenue_per_mw": 234850.0,
-      "yoy_change_pct": -73.5,
+      "yoy_change_pct": -76.3,
       "latest_year": 2026
     },
     {
@@ -2861,25 +2850,25 @@
       "latest_year": 2026
     },
     {
+      "project_id": "eildon",
+      "name": "Eildon",
+      "technology": "pumped_hydro",
+      "state": "VIC",
+      "capacity_mw": 120.0,
+      "latest_revenue_per_mw": 74579.0,
+      "prev_revenue_per_mw": 234850.0,
+      "yoy_change_pct": -68.2,
+      "latest_year": 2026
+    },
+    {
       "project_id": "shoalhaven",
       "name": "Shoalhaven",
       "technology": "pumped_hydro",
       "state": "NSW",
       "capacity_mw": 247.0,
-      "latest_revenue_per_mw": 43928.0,
+      "latest_revenue_per_mw": 49035.0,
       "prev_revenue_per_mw": 151414.0,
-      "yoy_change_pct": -71.0,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "finley-solar-farm",
-      "name": "Finley Solar Farm",
-      "technology": "solar",
-      "state": "NSW",
-      "capacity_mw": 133.0,
-      "latest_revenue_per_mw": 26177.0,
-      "prev_revenue_per_mw": 84193.0,
-      "yoy_change_pct": -68.9,
+      "yoy_change_pct": -67.6,
       "latest_year": 2026
     },
     {
@@ -2888,20 +2877,9 @@
       "technology": "bess",
       "state": "NSW",
       "capacity_mw": 50.0,
-      "latest_revenue_per_mw": 106480.0,
+      "latest_revenue_per_mw": 117237.0,
       "prev_revenue_per_mw": 333389.0,
-      "yoy_change_pct": -68.1,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "hazelwood-battery-energy-storage-system-hbess",
-      "name": "Hazelwood Battery Energy Storage System (HBESS)",
-      "technology": "bess",
-      "state": "VIC",
-      "capacity_mw": 150.0,
-      "latest_revenue_per_mw": 49907.0,
-      "prev_revenue_per_mw": 151546.0,
-      "yoy_change_pct": -67.1,
+      "yoy_change_pct": -64.8,
       "latest_year": 2026
     },
     {
@@ -2910,9 +2888,20 @@
       "technology": "bess",
       "state": "VIC",
       "capacity_mw": 300.0,
-      "latest_revenue_per_mw": 63546.0,
+      "latest_revenue_per_mw": 67622.0,
       "prev_revenue_per_mw": 187818.0,
-      "yoy_change_pct": -66.2,
+      "yoy_change_pct": -64.0,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "hazelwood-battery-energy-storage-system-hbess",
+      "name": "Hazelwood Battery Energy Storage System (HBESS)",
+      "technology": "bess",
+      "state": "VIC",
+      "capacity_mw": 150.0,
+      "latest_revenue_per_mw": 55960.0,
+      "prev_revenue_per_mw": 151546.0,
+      "yoy_change_pct": -63.1,
       "latest_year": 2026
     },
     {
@@ -2921,20 +2910,20 @@
       "technology": "bess",
       "state": "VIC",
       "capacity_mw": 30.0,
-      "latest_revenue_per_mw": 36516.0,
+      "latest_revenue_per_mw": 39344.0,
       "prev_revenue_per_mw": 103875.0,
-      "yoy_change_pct": -64.8,
+      "yoy_change_pct": -62.1,
       "latest_year": 2026
     },
     {
-      "project_id": "riverina-energy-storage-system-2",
-      "name": "Riverina Energy Storage System 2",
-      "technology": "bess",
+      "project_id": "finley-solar-farm",
+      "name": "Finley Solar Farm",
+      "technology": "solar",
       "state": "NSW",
-      "capacity_mw": 65.0,
-      "latest_revenue_per_mw": 120999.0,
-      "prev_revenue_per_mw": 334663.0,
-      "yoy_change_pct": -63.8,
+      "capacity_mw": 133.0,
+      "latest_revenue_per_mw": 32178.0,
+      "prev_revenue_per_mw": 84193.0,
+      "yoy_change_pct": -61.8,
       "latest_year": 2026
     },
     {
@@ -2943,20 +2932,20 @@
       "technology": "bess",
       "state": "NSW",
       "capacity_mw": 60.0,
-      "latest_revenue_per_mw": 166585.0,
+      "latest_revenue_per_mw": 181083.0,
       "prev_revenue_per_mw": 460382.0,
-      "yoy_change_pct": -63.8,
+      "yoy_change_pct": -60.7,
       "latest_year": 2026
     },
     {
-      "project_id": "chinchilla-bess",
-      "name": "Chinchilla BESS",
+      "project_id": "riverina-energy-storage-system-2",
+      "name": "Riverina Energy Storage System 2",
       "technology": "bess",
-      "state": "QLD",
-      "capacity_mw": 100.0,
-      "latest_revenue_per_mw": 96828.0,
-      "prev_revenue_per_mw": 256312.0,
-      "yoy_change_pct": -62.2,
+      "state": "NSW",
+      "capacity_mw": 65.0,
+      "latest_revenue_per_mw": 133906.0,
+      "prev_revenue_per_mw": 334663.0,
+      "yoy_change_pct": -60.0,
       "latest_year": 2026
     },
     {
@@ -2965,9 +2954,20 @@
       "technology": "pumped_hydro",
       "state": "NSW",
       "capacity_mw": 1800.0,
-      "latest_revenue_per_mw": 64952.0,
+      "latest_revenue_per_mw": 68500.0,
       "prev_revenue_per_mw": 170794.0,
-      "yoy_change_pct": -62.0,
+      "yoy_change_pct": -59.9,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "chinchilla-bess",
+      "name": "Chinchilla BESS",
+      "technology": "bess",
+      "state": "QLD",
+      "capacity_mw": 100.0,
+      "latest_revenue_per_mw": 109551.0,
+      "prev_revenue_per_mw": 256312.0,
+      "yoy_change_pct": -57.3,
       "latest_year": 2026
     },
     {
@@ -2976,64 +2976,9 @@
       "technology": "bess",
       "state": "VIC",
       "capacity_mw": 200.0,
-      "latest_revenue_per_mw": 128299.0,
+      "latest_revenue_per_mw": 140360.0,
       "prev_revenue_per_mw": 326370.0,
-      "yoy_change_pct": -60.7,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "wivenhoe",
-      "name": "Wivenhoe",
-      "technology": "pumped_hydro",
-      "state": "QLD",
-      "capacity_mw": 570.0,
-      "latest_revenue_per_mw": 101405.0,
-      "prev_revenue_per_mw": 252948.0,
-      "yoy_change_pct": -59.9,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "bouldercombe-battery-project",
-      "name": "Bouldercombe Battery project",
-      "technology": "bess",
-      "state": "QLD",
-      "capacity_mw": 50.0,
-      "latest_revenue_per_mw": 120396.0,
-      "prev_revenue_per_mw": 297385.0,
-      "yoy_change_pct": -59.5,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "broken-hill-bess",
-      "name": "Broken Hill BESS",
-      "technology": "bess",
-      "state": "NSW",
-      "capacity_mw": 50.0,
-      "latest_revenue_per_mw": 72475.0,
-      "prev_revenue_per_mw": 178019.0,
-      "yoy_change_pct": -59.3,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "bogong-mackay",
-      "name": "Bogong / Mackay",
-      "technology": "pumped_hydro",
-      "state": "VIC",
-      "capacity_mw": 300.0,
-      "latest_revenue_per_mw": 80734.0,
-      "prev_revenue_per_mw": 192002.0,
-      "yoy_change_pct": -58.0,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "wandoan-south-bess",
-      "name": "Wandoan South BESS",
-      "technology": "bess",
-      "state": "QLD",
-      "capacity_mw": 100.0,
-      "latest_revenue_per_mw": 104273.0,
-      "prev_revenue_per_mw": 237740.0,
-      "yoy_change_pct": -56.1,
+      "yoy_change_pct": -57.0,
       "latest_year": 2026
     },
     {
@@ -3048,168 +2993,58 @@
       "latest_year": 2026
     },
     {
-      "project_id": "blowering",
-      "name": "Blowering",
+      "project_id": "bogong-mackay",
+      "name": "Bogong / Mackay",
       "technology": "pumped_hydro",
+      "state": "VIC",
+      "capacity_mw": 300.0,
+      "latest_revenue_per_mw": 86878.0,
+      "prev_revenue_per_mw": 192002.0,
+      "yoy_change_pct": -54.8,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "bouldercombe-battery-project",
+      "name": "Bouldercombe Battery project",
+      "technology": "bess",
+      "state": "QLD",
+      "capacity_mw": 50.0,
+      "latest_revenue_per_mw": 134579.0,
+      "prev_revenue_per_mw": 297385.0,
+      "yoy_change_pct": -54.7,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "broken-hill-bess",
+      "name": "Broken Hill BESS",
+      "technology": "bess",
       "state": "NSW",
-      "capacity_mw": 80.0,
-      "latest_revenue_per_mw": 67279.0,
-      "prev_revenue_per_mw": 147783.0,
-      "yoy_change_pct": -54.5,
+      "capacity_mw": 50.0,
+      "latest_revenue_per_mw": 81168.0,
+      "prev_revenue_per_mw": 178019.0,
+      "yoy_change_pct": -54.4,
       "latest_year": 2026
     },
     {
-      "project_id": "dundonnell-wind-farm",
-      "name": "Dundonnell Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 336.0,
-      "latest_revenue_per_mw": 69115.0,
-      "prev_revenue_per_mw": 141735.0,
-      "yoy_change_pct": -51.2,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "mt-mercer-wind-farm",
-      "name": "Mt Mercer Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 131.2,
-      "latest_revenue_per_mw": 52433.0,
-      "prev_revenue_per_mw": 106330.0,
-      "yoy_change_pct": -50.7,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "yendon-wind-farm",
-      "name": "Yendon Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 142.0,
-      "latest_revenue_per_mw": 57208.0,
-      "prev_revenue_per_mw": 115585.0,
-      "yoy_change_pct": -50.5,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "moorabool-wind-farm",
-      "name": "Moorabool Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 305.0,
-      "latest_revenue_per_mw": 58036.0,
-      "prev_revenue_per_mw": 116538.0,
-      "yoy_change_pct": -50.2,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "kareeya",
-      "name": "Kareeya",
+      "project_id": "wivenhoe",
+      "name": "Wivenhoe",
       "technology": "pumped_hydro",
       "state": "QLD",
-      "capacity_mw": 86.4,
-      "latest_revenue_per_mw": 343004.0,
-      "prev_revenue_per_mw": 677143.0,
-      "yoy_change_pct": -49.3,
+      "capacity_mw": 570.0,
+      "latest_revenue_per_mw": 119892.0,
+      "prev_revenue_per_mw": 252948.0,
+      "yoy_change_pct": -52.6,
       "latest_year": 2026
     },
     {
-      "project_id": "berrybank-wind-farm",
-      "name": "Berrybank Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 281.1,
-      "latest_revenue_per_mw": 65710.0,
-      "prev_revenue_per_mw": 128653.0,
-      "yoy_change_pct": -48.9,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "kiata-wind-farm",
-      "name": "Kiata Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 31.0,
-      "latest_revenue_per_mw": 123519.0,
-      "prev_revenue_per_mw": 239779.0,
-      "yoy_change_pct": -48.5,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "elaine-wind-farm",
-      "name": "Elaine Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 82.0,
-      "latest_revenue_per_mw": 61593.0,
-      "prev_revenue_per_mw": 118158.0,
-      "yoy_change_pct": -47.9,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "salt-creek-wind-farm",
-      "name": "Salt Creek Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 54.0,
-      "latest_revenue_per_mw": 74183.0,
-      "prev_revenue_per_mw": 142345.0,
-      "yoy_change_pct": -47.9,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "murra-warra-wind-farm-stage-1",
-      "name": "Murra Warra Wind Farm - stage 1",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 225.7,
-      "latest_revenue_per_mw": 80088.0,
-      "prev_revenue_per_mw": 153162.0,
-      "yoy_change_pct": -47.7,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "murra-warra-wind-farm-stage-2",
-      "name": "Murra Warra Wind Farm - stage 2",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 209.0,
-      "latest_revenue_per_mw": 80088.0,
-      "prev_revenue_per_mw": 153162.0,
-      "yoy_change_pct": -47.7,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "oaklands-hill-wind-farm",
-      "name": "Oaklands Hill Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 68.0,
-      "latest_revenue_per_mw": 56150.0,
-      "prev_revenue_per_mw": 107350.0,
-      "yoy_change_pct": -47.7,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "silverton-wind-farm",
-      "name": "Silverton Wind Farm",
-      "technology": "wind",
-      "state": "NSW",
-      "capacity_mw": 200.0,
-      "latest_revenue_per_mw": 146281.0,
-      "prev_revenue_per_mw": 276280.0,
-      "yoy_change_pct": -47.1,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "flyers-creek-wind-farm",
-      "name": "Flyers Creek Wind Farm",
-      "technology": "wind",
-      "state": "NSW",
-      "capacity_mw": 145.5,
-      "latest_revenue_per_mw": 124055.0,
-      "prev_revenue_per_mw": 230680.0,
-      "yoy_change_pct": -46.2,
+      "project_id": "wandoan-south-bess",
+      "name": "Wandoan South BESS",
+      "technology": "bess",
+      "state": "QLD",
+      "capacity_mw": 100.0,
+      "latest_revenue_per_mw": 115689.0,
+      "prev_revenue_per_mw": 237740.0,
+      "yoy_change_pct": -51.3,
       "latest_year": 2026
     },
     {
@@ -3235,14 +3070,80 @@
       "latest_year": 2026
     },
     {
+      "project_id": "mt-mercer-wind-farm",
+      "name": "Mt Mercer Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 131.2,
+      "latest_revenue_per_mw": 57407.0,
+      "prev_revenue_per_mw": 106330.0,
+      "yoy_change_pct": -46.0,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "moorabool-wind-farm",
+      "name": "Moorabool Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 305.0,
+      "latest_revenue_per_mw": 63725.0,
+      "prev_revenue_per_mw": 116538.0,
+      "yoy_change_pct": -45.3,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "yendon-wind-farm",
+      "name": "Yendon Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 142.0,
+      "latest_revenue_per_mw": 64617.0,
+      "prev_revenue_per_mw": 115585.0,
+      "yoy_change_pct": -44.1,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "dundonnell-wind-farm",
+      "name": "Dundonnell Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 336.0,
+      "latest_revenue_per_mw": 79387.0,
+      "prev_revenue_per_mw": 141735.0,
+      "yoy_change_pct": -44.0,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "kareeya",
+      "name": "Kareeya",
+      "technology": "pumped_hydro",
+      "state": "QLD",
+      "capacity_mw": 86.4,
+      "latest_revenue_per_mw": 383083.0,
+      "prev_revenue_per_mw": 677143.0,
+      "yoy_change_pct": -43.4,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "elaine-wind-farm",
+      "name": "Elaine Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 82.0,
+      "latest_revenue_per_mw": 67824.0,
+      "prev_revenue_per_mw": 118158.0,
+      "yoy_change_pct": -42.6,
+      "latest_year": 2026
+    },
+    {
       "project_id": "hornsdale-power-reserve",
       "name": "Hornsdale Power Reserve",
       "technology": "bess",
       "state": "SA",
       "capacity_mw": 194.0,
-      "latest_revenue_per_mw": 18505.0,
+      "latest_revenue_per_mw": 19704.0,
       "prev_revenue_per_mw": 34239.0,
-      "yoy_change_pct": -46.0,
+      "yoy_change_pct": -42.5,
       "latest_year": 2026
     },
     {
@@ -3251,108 +3152,20 @@
       "technology": "bess",
       "state": "SA",
       "capacity_mw": 150.0,
-      "latest_revenue_per_mw": 18505.0,
+      "latest_revenue_per_mw": 19704.0,
       "prev_revenue_per_mw": 34239.0,
-      "yoy_change_pct": -46.0,
+      "yoy_change_pct": -42.5,
       "latest_year": 2026
     },
     {
-      "project_id": "stockyard-hill-wind-farm",
-      "name": "Stockyard Hill Wind Farm",
+      "project_id": "berrybank-wind-farm",
+      "name": "Berrybank Wind Farm",
       "technology": "wind",
       "state": "VIC",
-      "capacity_mw": 530.0,
-      "latest_revenue_per_mw": 71207.0,
-      "prev_revenue_per_mw": 131740.0,
-      "yoy_change_pct": -45.9,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "upper-tumut",
-      "name": "Upper Tumut",
-      "technology": "pumped_hydro",
-      "state": "NSW",
-      "capacity_mw": 665.0,
-      "latest_revenue_per_mw": 188720.0,
-      "prev_revenue_per_mw": 347662.0,
-      "yoy_change_pct": -45.7,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "challicum-hills",
-      "name": "Challicum Hills",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 52.5,
-      "latest_revenue_per_mw": 50878.0,
-      "prev_revenue_per_mw": 93307.0,
-      "yoy_change_pct": -45.5,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "tarraleah",
-      "name": "Tarraleah",
-      "technology": "pumped_hydro",
-      "state": "TAS",
-      "capacity_mw": 94.0,
-      "latest_revenue_per_mw": 281507.0,
-      "prev_revenue_per_mw": 514732.0,
-      "yoy_change_pct": -45.3,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "koorangie-energy-storage-system",
-      "name": "Koorangie Energy Storage System",
-      "technology": "bess",
-      "state": "VIC",
-      "capacity_mw": 185.0,
-      "latest_revenue_per_mw": 133669.0,
-      "prev_revenue_per_mw": 242426.0,
-      "yoy_change_pct": -44.9,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "ryan-corner-wind-farm",
-      "name": "Ryan Corner Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 218.0,
-      "latest_revenue_per_mw": 72356.0,
-      "prev_revenue_per_mw": 130339.0,
-      "yoy_change_pct": -44.5,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "bald-hills-wind-farm",
-      "name": "Bald Hills Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 106.0,
-      "latest_revenue_per_mw": 91869.0,
-      "prev_revenue_per_mw": 165618.0,
-      "yoy_change_pct": -44.5,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "macarthur-wind-farm",
-      "name": "Macarthur Wind Farm",
-      "technology": "wind",
-      "state": "VIC",
-      "capacity_mw": 420.0,
-      "latest_revenue_per_mw": 42601.0,
-      "prev_revenue_per_mw": 76393.0,
-      "yoy_change_pct": -44.2,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "bungala-one-solar-farm",
-      "name": "Bungala One Solar Farm",
-      "technology": "solar",
-      "state": "SA",
-      "capacity_mw": 110.0,
-      "latest_revenue_per_mw": 43215.0,
-      "prev_revenue_per_mw": 77426.0,
-      "yoy_change_pct": -44.2,
+      "capacity_mw": 281.1,
+      "latest_revenue_per_mw": 74125.0,
+      "prev_revenue_per_mw": 128653.0,
+      "yoy_change_pct": -42.4,
       "latest_year": 2026
     },
     {
@@ -3367,28 +3180,6 @@
       "latest_year": 2026
     },
     {
-      "project_id": "torrens-island-bess",
-      "name": "Torrens Island BESS",
-      "technology": "bess",
-      "state": "SA",
-      "capacity_mw": 250.0,
-      "latest_revenue_per_mw": 103884.0,
-      "prev_revenue_per_mw": 176358.0,
-      "yoy_change_pct": -41.1,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "guthega",
-      "name": "Guthega",
-      "technology": "pumped_hydro",
-      "state": "NSW",
-      "capacity_mw": 80.0,
-      "latest_revenue_per_mw": 135748.0,
-      "prev_revenue_per_mw": 229392.0,
-      "yoy_change_pct": -40.8,
-      "latest_year": 2026
-    },
-    {
       "project_id": "tungatinah",
       "name": "Tungatinah",
       "technology": "pumped_hydro",
@@ -3400,14 +3191,47 @@
       "latest_year": 2026
     },
     {
-      "project_id": "capital-battery",
-      "name": "Capital Battery",
+      "project_id": "salt-creek-wind-farm",
+      "name": "Salt Creek Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 54.0,
+      "latest_revenue_per_mw": 84981.0,
+      "prev_revenue_per_mw": 142345.0,
+      "yoy_change_pct": -40.3,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "kiata-wind-farm",
+      "name": "Kiata Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 31.0,
+      "latest_revenue_per_mw": 143392.0,
+      "prev_revenue_per_mw": 239779.0,
+      "yoy_change_pct": -40.2,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "koorangie-energy-storage-system",
+      "name": "Koorangie Energy Storage System",
       "technology": "bess",
+      "state": "VIC",
+      "capacity_mw": 185.0,
+      "latest_revenue_per_mw": 146034.0,
+      "prev_revenue_per_mw": 242426.0,
+      "yoy_change_pct": -39.8,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "upper-tumut",
+      "name": "Upper Tumut",
+      "technology": "pumped_hydro",
       "state": "NSW",
-      "capacity_mw": 100.0,
-      "latest_revenue_per_mw": 166407.0,
-      "prev_revenue_per_mw": 275280.0,
-      "yoy_change_pct": -39.5,
+      "capacity_mw": 665.0,
+      "latest_revenue_per_mw": 209679.0,
+      "prev_revenue_per_mw": 347662.0,
+      "yoy_change_pct": -39.7,
       "latest_year": 2026
     },
     {
@@ -3422,25 +3246,168 @@
       "latest_year": 2026
     },
     {
-      "project_id": "sunraysia-solar-farm",
-      "name": "Sunraysia Solar Farm",
-      "technology": "solar",
-      "state": "NSW",
-      "capacity_mw": 200.0,
-      "latest_revenue_per_mw": 62768.0,
-      "prev_revenue_per_mw": 101801.0,
-      "yoy_change_pct": -38.3,
+      "project_id": "oaklands-hill-wind-farm",
+      "name": "Oaklands Hill Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 68.0,
+      "latest_revenue_per_mw": 65519.0,
+      "prev_revenue_per_mw": 107350.0,
+      "yoy_change_pct": -39.0,
       "latest_year": 2026
     },
     {
-      "project_id": "tribute",
-      "name": "Tribute",
+      "project_id": "silverton-wind-farm",
+      "name": "Silverton Wind Farm",
+      "technology": "wind",
+      "state": "NSW",
+      "capacity_mw": 200.0,
+      "latest_revenue_per_mw": 170699.0,
+      "prev_revenue_per_mw": 276280.0,
+      "yoy_change_pct": -38.2,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "bungala-one-solar-farm",
+      "name": "Bungala One Solar Farm",
+      "technology": "solar",
+      "state": "SA",
+      "capacity_mw": 110.0,
+      "latest_revenue_per_mw": 47836.0,
+      "prev_revenue_per_mw": 77426.0,
+      "yoy_change_pct": -38.2,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "bald-hills-wind-farm",
+      "name": "Bald Hills Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 106.0,
+      "latest_revenue_per_mw": 102494.0,
+      "prev_revenue_per_mw": 165618.0,
+      "yoy_change_pct": -38.1,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "tarraleah",
+      "name": "Tarraleah",
       "technology": "pumped_hydro",
       "state": "TAS",
-      "capacity_mw": 92.0,
-      "latest_revenue_per_mw": 166915.0,
-      "prev_revenue_per_mw": 266254.0,
-      "yoy_change_pct": -37.3,
+      "capacity_mw": 94.0,
+      "latest_revenue_per_mw": 319450.0,
+      "prev_revenue_per_mw": 514732.0,
+      "yoy_change_pct": -37.9,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "torrens-island-bess",
+      "name": "Torrens Island BESS",
+      "technology": "bess",
+      "state": "SA",
+      "capacity_mw": 250.0,
+      "latest_revenue_per_mw": 109874.0,
+      "prev_revenue_per_mw": 176358.0,
+      "yoy_change_pct": -37.7,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "stockyard-hill-wind-farm",
+      "name": "Stockyard Hill Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 530.0,
+      "latest_revenue_per_mw": 82237.0,
+      "prev_revenue_per_mw": 131740.0,
+      "yoy_change_pct": -37.6,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "murra-warra-wind-farm-stage-1",
+      "name": "Murra Warra Wind Farm - stage 1",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 225.7,
+      "latest_revenue_per_mw": 96178.0,
+      "prev_revenue_per_mw": 153162.0,
+      "yoy_change_pct": -37.2,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "murra-warra-wind-farm-stage-2",
+      "name": "Murra Warra Wind Farm - stage 2",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 209.0,
+      "latest_revenue_per_mw": 96178.0,
+      "prev_revenue_per_mw": 153162.0,
+      "yoy_change_pct": -37.2,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "flyers-creek-wind-farm",
+      "name": "Flyers Creek Wind Farm",
+      "technology": "wind",
+      "state": "NSW",
+      "capacity_mw": 145.5,
+      "latest_revenue_per_mw": 144897.0,
+      "prev_revenue_per_mw": 230680.0,
+      "yoy_change_pct": -37.2,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "challicum-hills",
+      "name": "Challicum Hills",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 52.5,
+      "latest_revenue_per_mw": 58754.0,
+      "prev_revenue_per_mw": 93307.0,
+      "yoy_change_pct": -37.0,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "guthega",
+      "name": "Guthega",
+      "technology": "pumped_hydro",
+      "state": "NSW",
+      "capacity_mw": 80.0,
+      "latest_revenue_per_mw": 146106.0,
+      "prev_revenue_per_mw": 229392.0,
+      "yoy_change_pct": -36.3,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "hawkesdale-wind-farm",
+      "name": "Hawkesdale Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 89.5,
+      "latest_revenue_per_mw": 112178.0,
+      "prev_revenue_per_mw": 175848.0,
+      "yoy_change_pct": -36.2,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "ryan-corner-wind-farm",
+      "name": "Ryan Corner Wind Farm",
+      "technology": "wind",
+      "state": "VIC",
+      "capacity_mw": 218.0,
+      "latest_revenue_per_mw": 83384.0,
+      "prev_revenue_per_mw": 130339.0,
+      "yoy_change_pct": -36.0,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "capital-battery",
+      "name": "Capital Battery",
+      "technology": "bess",
+      "state": "NSW",
+      "capacity_mw": 100.0,
+      "latest_revenue_per_mw": 184857.0,
+      "prev_revenue_per_mw": 275280.0,
+      "yoy_change_pct": -32.8,
       "latest_year": 2026
     },
     {
@@ -3449,42 +3416,31 @@
       "technology": "pumped_hydro",
       "state": "TAS",
       "capacity_mw": 190.0,
-      "latest_revenue_per_mw": 265844.0,
+      "latest_revenue_per_mw": 287327.0,
       "prev_revenue_per_mw": 421640.0,
-      "yoy_change_pct": -37.0,
+      "yoy_change_pct": -31.9,
       "latest_year": 2026
     },
     {
-      "project_id": "yatpool-solar-farm",
-      "name": "Yatpool Solar Farm",
-      "technology": "solar",
-      "state": "VIC",
-      "capacity_mw": 81.0,
-      "latest_revenue_per_mw": 28730.0,
-      "prev_revenue_per_mw": 44898.0,
-      "yoy_change_pct": -36.0,
+      "project_id": "blowering",
+      "name": "Blowering",
+      "technology": "pumped_hydro",
+      "state": "NSW",
+      "capacity_mw": 80.0,
+      "latest_revenue_per_mw": 101941.0,
+      "prev_revenue_per_mw": 147783.0,
+      "yoy_change_pct": -31.0,
       "latest_year": 2026
     },
     {
-      "project_id": "girgarre-solar-farm",
-      "name": "Girgarre Solar Farm",
-      "technology": "solar",
-      "state": "VIC",
-      "capacity_mw": 76.0,
-      "latest_revenue_per_mw": 45131.0,
-      "prev_revenue_per_mw": 70093.0,
-      "yoy_change_pct": -35.6,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "john-butters",
-      "name": "John Butters",
+      "project_id": "devils-gate",
+      "name": "Devils Gate",
       "technology": "pumped_hydro",
       "state": "TAS",
-      "capacity_mw": 144.0,
-      "latest_revenue_per_mw": 252312.0,
-      "prev_revenue_per_mw": 388966.0,
-      "yoy_change_pct": -35.1,
+      "capacity_mw": 67.0,
+      "latest_revenue_per_mw": 224701.0,
+      "prev_revenue_per_mw": 322115.0,
+      "yoy_change_pct": -30.2,
       "latest_year": 2026
     },
     {
@@ -3493,20 +3449,31 @@
       "technology": "pumped_hydro",
       "state": "TAS",
       "capacity_mw": 34.0,
-      "latest_revenue_per_mw": 231314.0,
+      "latest_revenue_per_mw": 248533.0,
       "prev_revenue_per_mw": 356168.0,
-      "yoy_change_pct": -35.1,
+      "yoy_change_pct": -30.2,
       "latest_year": 2026
     },
     {
-      "project_id": "walla-walla-solar-farm",
-      "name": "Walla Walla Solar Farm",
+      "project_id": "tribute",
+      "name": "Tribute",
+      "technology": "pumped_hydro",
+      "state": "TAS",
+      "capacity_mw": 92.0,
+      "latest_revenue_per_mw": 188208.0,
+      "prev_revenue_per_mw": 266254.0,
+      "yoy_change_pct": -29.3,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "sunraysia-solar-farm",
+      "name": "Sunraysia Solar Farm",
       "technology": "solar",
       "state": "NSW",
-      "capacity_mw": 300.0,
-      "latest_revenue_per_mw": 49127.0,
-      "prev_revenue_per_mw": 72296.0,
-      "yoy_change_pct": -32.0,
+      "capacity_mw": 200.0,
+      "latest_revenue_per_mw": 73357.0,
+      "prev_revenue_per_mw": 101801.0,
+      "yoy_change_pct": -27.9,
       "latest_year": 2026
     },
     {
@@ -3515,53 +3482,42 @@
       "technology": "bess",
       "state": "SA",
       "capacity_mw": 200.0,
-      "latest_revenue_per_mw": 196743.0,
+      "latest_revenue_per_mw": 205510.0,
       "prev_revenue_per_mw": 282533.0,
-      "yoy_change_pct": -30.4,
+      "yoy_change_pct": -27.3,
       "latest_year": 2026
     },
     {
-      "project_id": "karadoc-solar-farm",
-      "name": "Karadoc Solar Farm",
+      "project_id": "yatpool-solar-farm",
+      "name": "Yatpool Solar Farm",
       "technology": "solar",
       "state": "VIC",
-      "capacity_mw": 90.0,
-      "latest_revenue_per_mw": 34191.0,
-      "prev_revenue_per_mw": 48628.0,
-      "yoy_change_pct": -29.7,
+      "capacity_mw": 81.0,
+      "latest_revenue_per_mw": 33835.0,
+      "prev_revenue_per_mw": 44898.0,
+      "yoy_change_pct": -24.6,
       "latest_year": 2026
     },
     {
-      "project_id": "glenrowan-west-solar-farm",
-      "name": "Glenrowan West Solar Farm",
+      "project_id": "girgarre-solar-farm",
+      "name": "Girgarre Solar Farm",
       "technology": "solar",
       "state": "VIC",
-      "capacity_mw": 110.0,
-      "latest_revenue_per_mw": 44117.0,
-      "prev_revenue_per_mw": 62333.0,
-      "yoy_change_pct": -29.2,
+      "capacity_mw": 76.0,
+      "latest_revenue_per_mw": 53009.0,
+      "prev_revenue_per_mw": 70093.0,
+      "yoy_change_pct": -24.4,
       "latest_year": 2026
     },
     {
-      "project_id": "winton-solar-farm",
-      "name": "Winton Solar Farm",
+      "project_id": "walla-walla-solar-farm",
+      "name": "Walla Walla Solar Farm",
       "technology": "solar",
-      "state": "VIC",
-      "capacity_mw": 85.0,
-      "latest_revenue_per_mw": 33311.0,
-      "prev_revenue_per_mw": 46775.0,
-      "yoy_change_pct": -28.8,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "numurkah-solar-farm",
-      "name": "Numurkah Solar Farm",
-      "technology": "solar",
-      "state": "VIC",
-      "capacity_mw": 128.0,
-      "latest_revenue_per_mw": 35077.0,
-      "prev_revenue_per_mw": 49087.0,
-      "yoy_change_pct": -28.5,
+      "state": "NSW",
+      "capacity_mw": 300.0,
+      "latest_revenue_per_mw": 55118.0,
+      "prev_revenue_per_mw": 72296.0,
+      "yoy_change_pct": -23.8,
       "latest_year": 2026
     },
     {
@@ -3570,31 +3526,53 @@
       "technology": "solar",
       "state": "QLD",
       "capacity_mw": 148.0,
-      "latest_revenue_per_mw": 34951.0,
+      "latest_revenue_per_mw": 38121.0,
       "prev_revenue_per_mw": 47987.0,
-      "yoy_change_pct": -27.2,
+      "yoy_change_pct": -20.6,
       "latest_year": 2026
     },
     {
-      "project_id": "limondale-solar-farm-1",
-      "name": "Limondale Solar Farm 1",
+      "project_id": "karadoc-solar-farm",
+      "name": "Karadoc Solar Farm",
       "technology": "solar",
-      "state": "NSW",
-      "capacity_mw": 306.0,
-      "latest_revenue_per_mw": 51574.0,
-      "prev_revenue_per_mw": 68673.0,
-      "yoy_change_pct": -24.9,
+      "state": "VIC",
+      "capacity_mw": 90.0,
+      "latest_revenue_per_mw": 40057.0,
+      "prev_revenue_per_mw": 48628.0,
+      "yoy_change_pct": -17.6,
       "latest_year": 2026
     },
     {
-      "project_id": "manildra-solar-farm",
-      "name": "Manildra Solar Farm",
+      "project_id": "glenrowan-west-solar-farm",
+      "name": "Glenrowan West Solar Farm",
       "technology": "solar",
-      "state": "NSW",
-      "capacity_mw": 46.7,
-      "latest_revenue_per_mw": 37756.0,
-      "prev_revenue_per_mw": 50281.0,
-      "yoy_change_pct": -24.9,
+      "state": "VIC",
+      "capacity_mw": 110.0,
+      "latest_revenue_per_mw": 51474.0,
+      "prev_revenue_per_mw": 62333.0,
+      "yoy_change_pct": -17.4,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "numurkah-solar-farm",
+      "name": "Numurkah Solar Farm",
+      "technology": "solar",
+      "state": "VIC",
+      "capacity_mw": 128.0,
+      "latest_revenue_per_mw": 40777.0,
+      "prev_revenue_per_mw": 49087.0,
+      "yoy_change_pct": -16.9,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "winton-solar-farm",
+      "name": "Winton Solar Farm",
+      "technology": "solar",
+      "state": "VIC",
+      "capacity_mw": 85.0,
+      "latest_revenue_per_mw": 39287.0,
+      "prev_revenue_per_mw": 46775.0,
+      "yoy_change_pct": -16.0,
       "latest_year": 2026
     },
     {
@@ -3603,42 +3581,20 @@
       "technology": "solar",
       "state": "QLD",
       "capacity_mw": 50.0,
-      "latest_revenue_per_mw": 55785.0,
+      "latest_revenue_per_mw": 61929.0,
       "prev_revenue_per_mw": 73562.0,
-      "yoy_change_pct": -24.2,
+      "yoy_change_pct": -15.8,
       "latest_year": 2026
     },
     {
-      "project_id": "sebastopol-solar-farm",
-      "name": "Sebastopol Solar Farm",
+      "project_id": "manildra-solar-farm",
+      "name": "Manildra Solar Farm",
       "technology": "solar",
       "state": "NSW",
-      "capacity_mw": 90.0,
-      "latest_revenue_per_mw": 62110.0,
-      "prev_revenue_per_mw": 81836.0,
-      "yoy_change_pct": -24.1,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "wemen-solar-farm",
-      "name": "Wemen Solar Farm",
-      "technology": "solar",
-      "state": "VIC",
-      "capacity_mw": 88.0,
-      "latest_revenue_per_mw": 35064.0,
-      "prev_revenue_per_mw": 46108.0,
-      "yoy_change_pct": -24.0,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "corowa-solar-farm",
-      "name": "Corowa Solar Farm",
-      "technology": "solar",
-      "state": "NSW",
-      "capacity_mw": 30.0,
-      "latest_revenue_per_mw": 82204.0,
-      "prev_revenue_per_mw": 107895.0,
-      "yoy_change_pct": -23.8,
+      "capacity_mw": 46.7,
+      "latest_revenue_per_mw": 42680.0,
+      "prev_revenue_per_mw": 50281.0,
+      "yoy_change_pct": -15.1,
       "latest_year": 2026
     },
     {
@@ -3647,20 +3603,9 @@
       "technology": "solar",
       "state": "NSW",
       "capacity_mw": 53.0,
-      "latest_revenue_per_mw": 71517.0,
+      "latest_revenue_per_mw": 80738.0,
       "prev_revenue_per_mw": 93206.0,
-      "yoy_change_pct": -23.3,
-      "latest_year": 2026
-    },
-    {
-      "project_id": "glenrowan-solar-farm",
-      "name": "Glenrowan Solar Farm",
-      "technology": "solar",
-      "state": "VIC",
-      "capacity_mw": 102.0,
-      "latest_revenue_per_mw": 40785.0,
-      "prev_revenue_per_mw": 51516.0,
-      "yoy_change_pct": -20.8,
+      "yoy_change_pct": -13.4,
       "latest_year": 2026
     },
     {
@@ -3669,20 +3614,64 @@
       "technology": "bess",
       "state": "VIC",
       "capacity_mw": 200.0,
-      "latest_revenue_per_mw": 63835.0,
+      "latest_revenue_per_mw": 68859.0,
       "prev_revenue_per_mw": 79299.0,
-      "yoy_change_pct": -19.5,
+      "yoy_change_pct": -13.2,
       "latest_year": 2026
     },
     {
-      "project_id": "new-england-solar-farm",
-      "name": "New England Solar Farm",
-      "technology": "hybrid",
+      "project_id": "corowa-solar-farm",
+      "name": "Corowa Solar Farm",
+      "technology": "solar",
       "state": "NSW",
-      "capacity_mw": 720.0,
-      "latest_revenue_per_mw": 40579.0,
-      "prev_revenue_per_mw": 50042.0,
-      "yoy_change_pct": -18.9,
+      "capacity_mw": 30.0,
+      "latest_revenue_per_mw": 94670.0,
+      "prev_revenue_per_mw": 107895.0,
+      "yoy_change_pct": -12.3,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "limondale-solar-farm-1",
+      "name": "Limondale Solar Farm 1",
+      "technology": "solar",
+      "state": "NSW",
+      "capacity_mw": 306.0,
+      "latest_revenue_per_mw": 60318.0,
+      "prev_revenue_per_mw": 68673.0,
+      "yoy_change_pct": -12.2,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "wemen-solar-farm",
+      "name": "Wemen Solar Farm",
+      "technology": "solar",
+      "state": "VIC",
+      "capacity_mw": 88.0,
+      "latest_revenue_per_mw": 41105.0,
+      "prev_revenue_per_mw": 46108.0,
+      "yoy_change_pct": -10.9,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "sebastopol-solar-farm",
+      "name": "Sebastopol Solar Farm",
+      "technology": "solar",
+      "state": "NSW",
+      "capacity_mw": 90.0,
+      "latest_revenue_per_mw": 74197.0,
+      "prev_revenue_per_mw": 81836.0,
+      "yoy_change_pct": -9.3,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "warwick-solar-farm",
+      "name": "Warwick Solar Farm",
+      "technology": "solar",
+      "state": "QLD",
+      "capacity_mw": 64.0,
+      "latest_revenue_per_mw": 47405.0,
+      "prev_revenue_per_mw": 51723.0,
+      "yoy_change_pct": -8.3,
       "latest_year": 2026
     },
     {
@@ -3691,9 +3680,20 @@
       "technology": "bess",
       "state": "SA",
       "capacity_mw": 30.0,
-      "latest_revenue_per_mw": 34145.0,
+      "latest_revenue_per_mw": 37174.0,
       "prev_revenue_per_mw": 40448.0,
-      "yoy_change_pct": -15.6,
+      "yoy_change_pct": -8.1,
+      "latest_year": 2026
+    },
+    {
+      "project_id": "new-england-solar-farm",
+      "name": "New England Solar Farm",
+      "technology": "hybrid",
+      "state": "NSW",
+      "capacity_mw": 720.0,
+      "latest_revenue_per_mw": 48013.0,
+      "prev_revenue_per_mw": 50042.0,
+      "yoy_change_pct": -4.1,
       "latest_year": 2026
     },
     {
@@ -3702,9 +3702,9 @@
       "technology": "bess",
       "state": "QLD",
       "capacity_mw": 200.0,
-      "latest_revenue_per_mw": 105098.0,
+      "latest_revenue_per_mw": 120211.0,
       "prev_revenue_per_mw": 112926.0,
-      "yoy_change_pct": -6.9,
+      "yoy_change_pct": 6.5,
       "latest_year": 2026
     }
   ],
@@ -3760,9 +3760,9 @@
       },
       {
         "year": 2026,
-        "total_revenue_m_aud": 681.6,
+        "total_revenue_m_aud": 755.0,
         "project_count": 33,
-        "mean_per_project_aud": 20653664.0
+        "mean_per_project_aud": 22878408.0
       }
     ],
     "hybrid": [
@@ -3792,9 +3792,9 @@
       },
       {
         "year": 2026,
-        "total_revenue_m_aud": 29.2,
+        "total_revenue_m_aud": 34.6,
         "project_count": 1,
-        "mean_per_project_aud": 29216880.0
+        "mean_per_project_aud": 34569360.0
       }
     ],
     "pumped_hydro": [
@@ -3848,9 +3848,9 @@
       },
       {
         "year": 2026,
-        "total_revenue_m_aud": 1143.5,
+        "total_revenue_m_aud": 1255.2,
         "project_count": 33,
-        "mean_per_project_aud": 34651081.0
+        "mean_per_project_aud": 38036839.0
       }
     ],
     "solar": [
@@ -3904,9 +3904,9 @@
       },
       {
         "year": 2026,
-        "total_revenue_m_aud": 556.5,
+        "total_revenue_m_aud": 647.4,
         "project_count": 78,
-        "mean_per_project_aud": 7134178.0
+        "mean_per_project_aud": 8299386.0
       }
     ],
     "wind": [
@@ -3960,11 +3960,11 @@
       },
       {
         "year": 2026,
-        "total_revenue_m_aud": 1288.4,
+        "total_revenue_m_aud": 1457.0,
         "project_count": 80,
-        "mean_per_project_aud": 16105554.0
+        "mean_per_project_aud": 18212564.0
       }
     ]
   },
-  "exported_at": "2026-11-30T07:08:56.769144"
+  "exported_at": "2026-12-07T07:12:55.063248"
 }

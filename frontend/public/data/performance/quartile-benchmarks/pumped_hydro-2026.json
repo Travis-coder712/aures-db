@@ -3,14 +3,14 @@
   "technology": "pumped_hydro",
   "benchmarks": {
     "capacity_factor": {
-      "q1": 14.08,
-      "median": 27.7,
-      "q3": 40.39
+      "q1": 13.62,
+      "median": 27.15,
+      "q3": 39.17
     },
     "revenue_per_mw": {
-      "q1": 117198.0,
-      "median": 185726.0,
-      "q3": 249714.0
+      "q1": 126155.0,
+      "median": 190246.0,
+      "q3": 260961.0
     }
   }
 }

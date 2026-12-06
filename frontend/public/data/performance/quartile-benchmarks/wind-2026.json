@@ -3,14 +3,14 @@
   "technology": "wind",
   "benchmarks": {
     "capacity_factor": {
-      "q1": 24.79,
-      "median": 29.12,
-      "q3": 32.86
+      "q1": 24.17,
+      "median": 28.99,
+      "q3": 33.04
     },
     "revenue_per_mw": {
-      "q1": 75641.0,
-      "median": 112613.0,
-      "q3": 153729.0
+      "q1": 87595.0,
+      "median": 130235.0,
+      "q3": 171151.0
     }
   }
 }

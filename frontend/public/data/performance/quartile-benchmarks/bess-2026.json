@@ -3,14 +3,14 @@
   "technology": "bess",
   "benchmarks": {
     "capacity_factor": {
-      "q1": 7.18,
-      "median": 11.58,
-      "q3": 14.88
+      "q1": 7.17,
+      "median": 11.5,
+      "q3": 14.56
     },
     "revenue_per_mw": {
-      "q1": 63835.0,
-      "median": 106480.0,
-      "q3": 141264.0
+      "q1": 69440.0,
+      "median": 120211.0,
+      "q3": 156309.0
     }
   }
 }
