@@ -174,13 +174,24 @@
     {
       "year": 2026,
       "month": 11,
-      "energy_discharged_mwh": 10753.4,
-      "energy_charged_mwh": 12445.7,
-      "avg_charge_price": 27.39,
-      "avg_discharge_price": 109.25,
-      "utilisation_pct": 7.5,
-      "cycles": 26.9,
-      "revenue_aud": 2681798.0
+      "energy_discharged_mwh": 11002.6,
+      "energy_charged_mwh": 12678.0,
+      "avg_charge_price": 26.64,
+      "avg_discharge_price": 108.44,
+      "utilisation_pct": 7.6,
+      "cycles": 27.5,
+      "revenue_aud": 2715403.0
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "energy_discharged_mwh": 5061.7,
+      "energy_charged_mwh": 5573.7,
+      "avg_charge_price": 7.19,
+      "avg_discharge_price": 118.9,
+      "utilisation_pct": 3.4,
+      "cycles": 12.7,
+      "revenue_aud": 1158807.0
     }
   ],
   "storage_mwh": 399.84

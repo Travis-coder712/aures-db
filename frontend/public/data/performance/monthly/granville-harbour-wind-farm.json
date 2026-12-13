@@ -665,10 +665,18 @@
     {
       "year": 2026,
       "month": 11,
-      "capacity_factor_pct": 27.0,
-      "energy_mwh": 21557.3,
-      "revenue_aud": 1466017.0,
-      "energy_price_received": 68.01
+      "capacity_factor_pct": 28.6,
+      "energy_mwh": 22860.2,
+      "revenue_aud": 1497320.0,
+      "energy_price_received": 65.5
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "capacity_factor_pct": 23.6,
+      "energy_mwh": 19480.5,
+      "revenue_aud": 664967.0,
+      "energy_price_received": 34.13
     }
   ]
 }

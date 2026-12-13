@@ -1631,9 +1631,19 @@
       "state": "NSW",
       "year": 2026,
       "month": 11,
-      "wind_cf": 27.7,
-      "solar_cf": 19.7,
-      "combined_cf": 22.7,
+      "wind_cf": 28.2,
+      "solar_cf": 20.4,
+      "combined_cf": 23.3,
+      "wind_mw": 2807.0,
+      "solar_mw": 4685.0
+    },
+    {
+      "state": "NSW",
+      "year": 2026,
+      "month": 12,
+      "wind_cf": 10.9,
+      "solar_cf": 12.8,
+      "combined_cf": 12.1,
       "wind_mw": 2807.0,
       "solar_mw": 4685.0
     },
@@ -2672,8 +2682,8 @@
       "year": 2026,
       "month": 8,
       "wind_cf": 37.1,
-      "solar_cf": 20.8,
-      "combined_cf": 24.7,
+      "solar_cf": 20.9,
+      "combined_cf": 24.8,
       "wind_mw": 1009.0,
       "solar_mw": 3190.0
     },
@@ -2682,7 +2692,7 @@
       "year": 2026,
       "month": 9,
       "wind_cf": 33.5,
-      "solar_cf": 19.9,
+      "solar_cf": 20.0,
       "combined_cf": 23.2,
       "wind_mw": 1009.0,
       "solar_mw": 3190.0
@@ -2692,8 +2702,8 @@
       "year": 2026,
       "month": 10,
       "wind_cf": 31.4,
-      "solar_cf": 17.3,
-      "combined_cf": 20.7,
+      "solar_cf": 17.4,
+      "combined_cf": 20.8,
       "wind_mw": 1009.0,
       "solar_mw": 3190.0
     },
@@ -2701,9 +2711,19 @@
       "state": "QLD",
       "year": 2026,
       "month": 11,
-      "wind_cf": 26.5,
-      "solar_cf": 24.1,
-      "combined_cf": 24.7,
+      "wind_cf": 27.1,
+      "solar_cf": 25.2,
+      "combined_cf": 25.7,
+      "wind_mw": 1009.0,
+      "solar_mw": 3190.0
+    },
+    {
+      "state": "QLD",
+      "year": 2026,
+      "month": 12,
+      "wind_cf": 14.3,
+      "solar_cf": 11.9,
+      "combined_cf": 12.5,
       "wind_mw": 1009.0,
       "solar_mw": 3190.0
     },
@@ -3771,11 +3791,21 @@
       "state": "SA",
       "year": 2026,
       "month": 11,
-      "wind_cf": 26.2,
-      "solar_cf": 12.3,
-      "combined_cf": 24.7,
+      "wind_cf": 26.5,
+      "solar_cf": 13.6,
+      "combined_cf": 25.1,
       "wind_mw": 2585.0,
       "solar_mw": 315.0
+    },
+    {
+      "state": "SA",
+      "year": 2026,
+      "month": 12,
+      "wind_cf": 9.2,
+      "solar_cf": 5.9,
+      "combined_cf": 8.8,
+      "wind_mw": 2795.0,
+      "solar_mw": 422.0
     },
     {
       "state": "TAS",
@@ -4841,9 +4871,19 @@
       "state": "TAS",
       "year": 2026,
       "month": 11,
-      "wind_cf": 30.0,
+      "wind_cf": 31.7,
       "solar_cf": 0,
-      "combined_cf": 30.0,
+      "combined_cf": 31.7,
+      "wind_mw": 561.0,
+      "solar_mw": 0
+    },
+    {
+      "state": "TAS",
+      "year": 2026,
+      "month": 12,
+      "wind_cf": 23.1,
+      "solar_cf": 0,
+      "combined_cf": 23.1,
       "wind_mw": 561.0,
       "solar_mw": 0
     },
@@ -5911,12 +5951,22 @@
       "state": "VIC",
       "year": 2026,
       "month": 11,
-      "wind_cf": 23.8,
-      "solar_cf": 22.9,
-      "combined_cf": 23.6,
+      "wind_cf": 24.3,
+      "solar_cf": 24.0,
+      "combined_cf": 24.2,
+      "wind_mw": 4384.0,
+      "solar_mw": 1198.0
+    },
+    {
+      "state": "VIC",
+      "year": 2026,
+      "month": 12,
+      "wind_cf": 9.5,
+      "solar_cf": 13.0,
+      "combined_cf": 10.3,
       "wind_mw": 4384.0,
       "solar_mw": 1198.0
     }
   ],
-  "exported_at": "2026-12-07T07:12:55.029952"
+  "exported_at": "2026-12-14T07:04:27.702724"
 }

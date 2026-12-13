@@ -853,6 +853,14 @@
       "energy_mwh": 19808.9,
       "revenue_aud": 1789809.0,
       "energy_price_received": 90.35
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "capacity_factor_pct": 8.0,
+      "energy_mwh": 6386.4,
+      "revenue_aud": 541440.0,
+      "energy_price_received": 84.78
     }
   ]
 }
